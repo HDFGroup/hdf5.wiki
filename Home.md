@@ -1,4 +1,4 @@
-Welcome to the hdf5 wiki!
+Welcome to the HDF5 wiki!
 
 The wiki is where we will document HDF5 development practices and the decisions made at the Thursday HDF5 Working Group meetings.
 
