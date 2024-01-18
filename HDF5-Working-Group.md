@@ -2,6 +2,7 @@
 
 ## Agenda
 * Discuss how the chunk cache discussion went
+* Library changes, etc.
 
 ## Notes
 
