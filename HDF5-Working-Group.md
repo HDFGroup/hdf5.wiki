@@ -2,9 +2,21 @@
 
 ## Agenda
 * Discuss how the chunk cache discussion went
-* Library changes, etc.
+* Library PRs, issues, etc.
 
 ## Notes
+
+**Discuss how the chunk cache discussion went**
+* John Mainzer / Lifeboat will be reworking the chunk cache for sparse data and thread-safety
+* The chunk cache used to be per-file (currently per-dataset - performance was poor w/ per-file)
+* The per-file --> per-dataset change was in 1.6
+* John wants to go back to one cache per file or even one cache for many files
+* John is exploring data structures and algorithms (lock-free hash tables suitable?)
+* Actual work would only take place if Lifeboat gets a phase II grant (end of Feb)
+
+**Library PRs, issues, etc.**
+* Jordan's type conversion fix is super important and needs to get into 1.14.4. Quincey will review.
+* The -shared CMake extensions for tools, libraries, etc. will be removed by default in 1.14.4. CMake will work more like the Autotools, though compatibility options will be provided if you want the old behavior.
 
 # 11 January 2024
 
