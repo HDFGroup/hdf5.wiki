@@ -1,7 +1,7 @@
 # 25 January 2024
 
 ## Agenda
-* Discuss propagating group creation properties to intermediate groups (https://github.com/HDFGroup/hdf5/issues/3945)
+* Discuss propagating group creation properties to intermediate groups (#3945)
 
 ## Notes
 *
