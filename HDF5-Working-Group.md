@@ -1,3 +1,11 @@
+# 25 January 2024
+
+## Agenda
+* Discuss propagating group creation properties to intermediate groups
+
+## Notes
+*
+
 # 18 January 2024
 
 ## Agenda
