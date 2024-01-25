@@ -6,8 +6,17 @@
 
 ## Notes
 **GCPL propagation**
+* We'll propagate the properties to the intermediate groups
+* Might require some finagling to deal with non-group creation
 
-**float16**
+**New types: float16, complex, Boolean**
+* We should look at FP8 as well, possibly other ML/DL convenience reduced types
+* Should also consider adding Boolean support from Jerome's RFC
+* Need to look at NVidia's compilers
+* NATIVE macros will map to H5I_INAVLID_HID when there is no compiler support for a type
+* Complex should be a real atomic type, not a struct of two doubles or whatnot
+* Might add some conversions to common current complex number hacks, like a struct of two doubles, etc.
+* How will complex numbers be printed in h5dump, etc.?
 
 # 18 January 2024
 
