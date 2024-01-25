@@ -2,9 +2,12 @@
 
 ## Agenda
 * Discuss propagating group creation properties to intermediate groups (https://github.com/HDFGroup/hdf5/issues/3945)
+* Discuss float16 RFC
 
 ## Notes
-*
+**GCPL propagation**
+
+**float16**
 
 # 18 January 2024
 
