@@ -5,11 +5,11 @@
 * Discuss float16 RFC
 
 ## Notes
-**GCPL propagation**
+### GCPL propagation
 * We'll propagate the properties to the intermediate groups
 * Might require some finagling to deal with non-group creation
 
-**New types: float16, complex, Boolean**
+### New types: float16, complex, Boolean
 * We should look at FP8 as well, possibly other ML/DL convenience reduced types
 * Should also consider adding Boolean support from Jerome's RFC
 * Need to look at NVidia's compilers
@@ -26,7 +26,7 @@
 
 ## Notes
 
-**Discuss how the chunk cache discussion went**
+### Discuss how the chunk cache discussion went
 * John Mainzer / Lifeboat will be reworking the chunk cache for sparse data and thread-safety
 * The chunk cache used to be per-file (currently per-dataset - performance was poor w/ per-file)
 * The per-file --> per-dataset change was in 1.6
@@ -34,7 +34,7 @@
 * John is exploring data structures and algorithms (lock-free hash tables suitable?)
 * Actual work would only take place if Lifeboat gets a phase II grant (end of Feb)
 
-**Library PRs, issues, etc.**
+### Library PRs, issues, etc.
 * Jordan's type conversion fix is super important and needs to get into 1.14.4. Quincey will review.
 * The -shared CMake extensions for tools, libraries, etc. will be removed by default in 1.14.4. CMake will work more like the Autotools, though compatibility options will be provided if you want the old behavior.
 
