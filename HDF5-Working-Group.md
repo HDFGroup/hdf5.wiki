@@ -2,16 +2,24 @@
 
 ## Agenda
 * Float16 RFC update
+* Citing HDF5 PR
 * HDF5 goings on
 * Debug API?
 
 ## Notes
 ### New types: float16, complex, Boolean
+* Do we need a recap of type conversion in the RFC?
+* We should definitely have examples in the docs for when a particular type is not supported
+* What about quad precision floats (128-bit, supported in GNU, numpy and Fortran already support, there's an IEEE standard)?
+
+### Citing HDF5 PR
+* Merged
 
 ### HDF5 goings on
+* Nothing too exciting
 
 ### Debug API
-
+* General agreement that some low-level API calls could go in a special debug header that would not be a formal part of the 'public API'
 
 # 25 January 2024
 
