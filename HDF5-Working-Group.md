@@ -1,3 +1,18 @@
+# 1 February 2024
+
+## Agenda
+* Float16 RFC update
+* HDF5 goings on
+* Debug API?
+
+## Notes
+### New types: float16, complex, Boolean
+
+### HDF5 goings on
+
+### Debug API
+
+
 # 25 January 2024
 
 ## Agenda
