@@ -1,3 +1,24 @@
+# 8 February 2024
+
+## Agenda
+* Float16 RFC update
+* Chat about chunk cache meeting
+
+## Notes
+### Float16, etc.
+* Brief discussion of complex datatypes, will keep on working on the RFC
+
+### Chunk cache discussion
+* Will kick this down the road until there are phase II funds (April?)
+
+### GitHub goings on
+* Need to have ABI checks when merging to 1.14
+* Need to be able to easily find ABI check results for develop, 1.14
+* Are build-only checks running tests?
+
+### Misc questions
+* Do the Autotools + gcc strip -g (or not pass it) to the compiler, linker, etc. ? Is -s getting passed down and superseding -g? John M. will hassle Dana if --enable-symbols doesn't work.
+
 # 1 February 2024
 
 ## Agenda
