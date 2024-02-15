@@ -1,3 +1,16 @@
+# 15 February 2024
+
+## Agenda
+* PR #4017 (improves flush performance)
+* Other library goings on
+
+## Notes
+### Flush performance PR
+*
+
+### GitHub goings on
+*
+
 # 8 February 2024
 
 ## Agenda
