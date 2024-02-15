@@ -6,10 +6,15 @@
 
 ## Notes
 ### Flush performance PR
-*
+* Looks good at a first glance
+* We'll discuss next week and merge after the HDF5WG
 
 ### GitHub goings on
-*
+* FAPL changes will propagate to sub-files in things like VDS, external links
+* Should change the behavior of H5Pset_elink_fapl() so you get the propagating behavior and only have to use the API call if you want something different
+
+### Quincey's NVidia todo list
+* ~20 project ideas regarding GDS, etc.
 
 # 8 February 2024
 
