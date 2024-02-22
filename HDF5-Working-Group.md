@@ -1,3 +1,10 @@
+# 22 February 2024
+
+## Agenda
+* PR #4017 (improves flush performance) <-- Click merge button if no objections
+* float16 goings on
+* Other library happenings
+
 # 15 February 2024
 
 ## Agenda
