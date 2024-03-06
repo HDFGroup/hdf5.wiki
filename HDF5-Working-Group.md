@@ -1,3 +1,10 @@
+# 6 March 2024
+
+## Agenda
+* float16 goings on
+* The TRACE macros and related
+* PR/issue highlights
+
 # 22 February 2024
 
 ## Agenda
