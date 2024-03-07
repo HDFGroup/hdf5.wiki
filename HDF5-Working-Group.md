@@ -5,6 +5,24 @@
 * The TRACE macros and related
 * PR/issue highlights
 
+### float16 goings on
+* Going pretty well
+* Dealing with quirky platforms/compilers
+* Scot says there are some Fortran issues with Flang (REAL16 support is in Fortran 2023 - Flang is the only compiler that supports this (currenty))
+
+### TRACE macros
+* Discussion
+* Thoughts?
+* Jordan: Never found it to be useful at all
+* Decision is to merge existing PR, then tag in GH, and then create a PR to yank
+
+### PR/issue highlights
+* (#4070 - BE examples fail) What do we do about examples?
+* Jordan says h5ls and h5dump have opposite ideas about printing types (we should fix this)
+* (#4064 - ros3 VFD secret length) Can go in. Dana will fix the stack allocations later.
+* (#4062 - static CRT link) Can go in. Dana will update the PR to have a "don't use this!" comment
+* (#4060 - long double test) Can go in
+
 # 29 February 2024 (No meeting - USENIX FAST)
 
 # 22 February 2024
