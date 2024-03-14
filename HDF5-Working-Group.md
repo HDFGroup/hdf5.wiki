@@ -1,3 +1,18 @@
+# 14 March 2024
+
+## Agenda
+* float16 goings on
+* PR/issue highlights
+
+### float16 goings on
+* Will merge PR on Friday
+
+### PRs and Issues
+* Not much exciting going on
+* John may have H5I lock-free code for us to look at in April
+* Mark can help us with HDF Java --> Maven in April
+* Quincey talked about the need for H5I locks even with lock-free data structures
+
 # 7 March 2024
 
 ## Agenda
