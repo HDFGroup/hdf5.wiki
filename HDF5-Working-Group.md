@@ -9,7 +9,8 @@
 * Release will be next Thursday (March 28)
 
 ### PR/issue highlights
-
+* Issue #108 - Needs a file format bump, might want to boost to 64-bit chunks, could do as a part of sparse work
+* PR #4166 - Jordan will close, we'll revisit for 1.14.5 (possibly a doc change)
 
 # 14 March 2024
 
