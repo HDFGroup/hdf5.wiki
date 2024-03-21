@@ -4,6 +4,13 @@
 * Upcoming release
 * PR/issue highlights
 
+### Upcoming release
+* Try to get your code in by Friday (March 22)
+* Release will be next Thursday (March 28)
+
+### PR/issue highlights
+
+
 # 14 March 2024
 
 ## Agenda
