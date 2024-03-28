@@ -24,6 +24,10 @@
 * Tentative: yes, but we should think about the implications of this
 * What about things that were mandatory in C99 but optional in C11?
 * MSVC: yes (2022, some is preliminary) XLC: yes (LLVM-based 17.x) --> threads/atomics/generics
+* https://devblogs.microsoft.com/cppblog/c11-threads-in-visual-studio-2022-version-17-8-preview-2/
+* https://www.ibm.com/docs/en/openxl-c-and-cpp-aix/17.1.0?topic=infrastructure-enhanced-language-standard-support
+* https://clang.llvm.org/c_status.html
+* https://gcc.gnu.org/wiki/C11Status
 ### PR/issue highlights
 * Big set of changes from Quincey / AWS has been merged (thanks!)
 * NOTE: These will be filed as Mitre CVEs
