@@ -1,3 +1,17 @@
+# 28 March 2024
+
+## Agenda
+* Release status
+* Quincey's threadsafety wrapper work
+* Do we mandate C11? (at least in develop)
+* PR/issue highlights
+
+### Release status
+* Delayed until early/mid-April (waiting on a security patch from Amazon)
+### Quincey's threadsafety wrapper work
+### Do we mandate C11? (at least in develop)
+### PR/issue highlights
+
 # 21 March 2024
 
 ## Agenda
