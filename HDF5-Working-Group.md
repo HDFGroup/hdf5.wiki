@@ -15,6 +15,8 @@
 ### Quincey's threadsafety wrapper work
 ### Do we mandate C11? (at least in develop)
 ### PR/issue highlights
+* Big set of changes from Quincey / AWS has been merged (thanks!)
+* NOTE: These will be filed as Mitre CVEs
 
 # 21 March 2024
 
