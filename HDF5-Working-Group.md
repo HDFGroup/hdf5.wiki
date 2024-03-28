@@ -6,17 +6,38 @@
 * Quincey's threadsafety wrapper work
 * Do we mandate C11? (at least in develop)
 * PR/issue highlights
+* Crashproofing RFC
 
 ### Release status
 * Delayed until early/mid-April (waiting on a security patch from Amazon)
 ### #3505: off_t --> HDoff_t
 * We did not version anything when we went from hid_t int --> int64_t in 1.8/10
 * Let's merge this PR (can't go to 1.14)
-### Quincey's threadsafety wrapper work
+* This is fine
+* Quincey sees off_t issues on his Mac w/ gcc 13
 ### Do we mandate C11? (at least in develop)
+* Generally supported in modern compilers
+* Generics would be handy (mandatory)
+* Threads would be handy (optional)
+* Atomics would be handy (optional)
+* Other things? Unicode?
+* Tentative: yes, but we should think about the implications of this
+* What about things that were mandatory in C99 but optional in C11?
+* MSVC: yes (2022, some is preliminary) XLC: yes (LLVM-based 17.x) --> threads/atomics/generics
 ### PR/issue highlights
 * Big set of changes from Quincey / AWS has been merged (thanks!)
 * NOTE: These will be filed as Mitre CVEs
+### Quincey's threadsafety wrapper work
+* https://github.com/qkoziol/hdf5/tree/threading_updates
+* Nice improvements, cleans up a lot of subfiling's threading code
+* Would be even nicer if we mandated C11 (see above)
+* Will have a PR soon
+* Will hold off on merging until 1.14.4 is finalized
+### Crashproofing RFC
+* John Mainzer insists that VFD SWMR has many of these features
+* Will send out the RFC to meeting attendees
+* Will schedule a follow-up meeting to discuss
+* Neil will present at next week's call the doctor meeting
 
 # 21 March 2024
 
