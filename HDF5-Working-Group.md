@@ -2,12 +2,16 @@
 
 ## Agenda
 * Release status
+* #3505: off_t --> HDoff_t
 * Quincey's threadsafety wrapper work
 * Do we mandate C11? (at least in develop)
 * PR/issue highlights
 
 ### Release status
 * Delayed until early/mid-April (waiting on a security patch from Amazon)
+### #3505: off_t --> HDoff_t
+* We did not version anything when we went from hid_t int --> int64_t in 1.8/10
+* Let's merge this PR (can't go to 1.14)
 ### Quincey's threadsafety wrapper work
 ### Do we mandate C11? (at least in develop)
 ### PR/issue highlights
