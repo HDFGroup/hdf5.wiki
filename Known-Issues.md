@@ -1,3 +1,15 @@
+# Android
+
+NDK and OpenHarmony SDK can build with CMake but tests will fail.
+
+# GCC MinGW64 Cross Compilation
+
+Build is fine with CMake. Some tests will fail.
+
+# Cygwin Autotools
+
+Tests fail. Use CMake to make tests pass.
+
 # Subfiling VFD
 
 C11 stdatomic.h must be available.
@@ -14,6 +26,7 @@ HDF5 doesn't support 128 (or above) bit integer natively.
 # vcpkg
 
 Ubuntu Preview / WSL doesn't work for hdf5:mingw64 package.
+Ubuntu 22.04 / WSL works fine.
 
 # OpenMPI
 
