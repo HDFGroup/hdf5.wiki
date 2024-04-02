@@ -28,6 +28,8 @@ Version 4.1.5 or above is necessary to pass all tests.
 
 # MPICH
 
+4.2 or above is necessary for all tests to pass.
+
 | OS | Version |
 |----| --------|
 | Oracle 9.1 | 4.1.1 |
@@ -39,10 +41,10 @@ Never assume zlib output is the same.
 zlib works differently on different CPU architectures. 
 Fedora now uses zlib-ng.
 
-# s390x riscv64 Autotools
+# s390x & riscv64 Autotools
 
  g++ is required. 
- libcpp is required. Install it via cmake package.
+ libcpp is required.
 
 # NFS Doesn't Work
 
