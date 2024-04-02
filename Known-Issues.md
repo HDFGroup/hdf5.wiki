@@ -7,6 +7,6 @@ Subfiling VFD requires atomic operations support.  C11 stdatomic.h NOT
   available.
 ```
 
-# No Support for 128( or above) bit Integer
+# No Support for 128 bit Integer
 
-HDF5 doesn't support 128 bit integer natively.
+HDF5 doesn't support 128 (or above) bit integer natively.
