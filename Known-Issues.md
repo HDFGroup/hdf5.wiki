@@ -4,7 +4,7 @@ Build is fine with both CMake and Autotools. Tests fail.
 
 # cpp_testhdf5
 
-Test fails on VS 2019 during clean-up.
+Test fails on VS 2019 clang-cl 12.0 during clean-up. MSVC is fine.
 
 # Android
 
