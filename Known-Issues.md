@@ -119,7 +119,7 @@ checking if Fortran compiler version compatible with Fortran 2003... no
 configure: error: Fortran compiler lacks required Fortran 2003 features; unsupported Fortran 2003 compiler, remove --enable-fortran
 ```
 
-# Flang-new Latest
+## Flang-new Latest
 
 Configuration fails:
 
