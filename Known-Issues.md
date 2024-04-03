@@ -1,3 +1,7 @@
+# MSYS2
+
+Build is fine with both CMake and Autotools. Tests fail.
+
 # cpp_testhdf5
 
 Test fails on VS 2019 during clean-up.
