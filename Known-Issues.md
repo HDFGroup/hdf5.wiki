@@ -20,7 +20,7 @@ Tests fail. Use CMake to make tests pass.
 
 # Subfiling VFD
 
-C11 stdatomic.h must be available.
+C11 stdatomic.h must be available. Use latest MPICH / OpenMPI to make tests pass.
 
 ```
 Subfiling VFD requires atomic operations support.  C11 stdatomic.h NOT
