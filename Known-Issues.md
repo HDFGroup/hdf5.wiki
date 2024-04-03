@@ -1,6 +1,10 @@
+# cpp_testhdf5
+
+Test fails on VS 2019 during clean-up.
+
 # Android
 
-NDK and OpenHarmony SDK can build with CMake but tests will fail.
+NDK and OpenHarmony SDK can build HDF5 with CMake. Tests will fail.
 
 # GCC MinGW64 Cross Compilation
 
