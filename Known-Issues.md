@@ -67,10 +67,6 @@ Fedora now uses zlib-ng.
  g++ is required. 
  libcpp is required.
 
-# NFS Doesn't Work
-
-`use_append_mchunks` test will fail.
-
 # Windows Intel oneAPI HPC Toolkit
 
 Intel oneAPI MPI is mostly 3.x and supports some 4.0.
@@ -99,10 +95,6 @@ The following tests FAILED:
 The following tests FAILED:
 	105 - H5SHELL-test_swmr (Timeout)
 ```
-
-# CTEST_TEST_TIMEOUT
-
-Some tests (e.g., swmr) do not have TIMEOUT property.
 
 # NVHPC 24.3
 
