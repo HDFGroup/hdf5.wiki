@@ -1,3 +1,13 @@
+# 4 April 2024
+
+## Agenda
+* Release goings on
+* Locking protocols discussion (Quincey Koziol)
+
+#### Release goings on
+
+### Locking protocols discussion
+
 # 28 March 2024
 
 ## Agenda
