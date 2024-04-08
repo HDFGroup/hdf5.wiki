@@ -1,3 +1,9 @@
+# 11 April 2024
+
+## Agenda
+* Release goings on
+* Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
+
 # 4 April 2024
 
 ## Agenda
