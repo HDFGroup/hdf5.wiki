@@ -83,7 +83,7 @@
 | OS  | Build | Compiler | Status |
 | ----| ----- | ---------| ------ |
 | Ubuntu 22.04 | CMake | gcc | [![lin d](https://github.com/hyoklee/actions/actions/workflows/lin-d.yml/badge.svg)](https://github.com/hyoklee/actions/actions/workflows/lin-d.yml)|
-| Ubuntu 20.04 | CMake | gcc | [![lin20 d](https://github.com/hyoklee/actions/actions/workflows/lin-d.yml/badge.svg)](https://github.com/hyoklee/actions/actions/workflows/lin20-d.yml)|
+| Ubuntu 20.04 | CMake | gcc | [![lin20 d](https://github.com/hyoklee/actions/actions/workflows/lin20-d.yml/badge.svg)](https://github.com/hyoklee/actions/actions/workflows/lin20-d.yml)|
 | Ubuntu 22.04 | Autotools | gcc |  [![lin auto d](https://github.com/hyoklee/actions/actions/workflows/lin-auto-d.yml/badge.svg)](https://github.com/hyoklee/actions/actions/workflows/lin-auto-d.yml)  |
 | Ubuntu 22.04 | CMake | icx |  [![lin icx d](https://github.com/hyoklee/actions/actions/workflows/lin-icx-d.yml/badge.svg)](https://github.com/hyoklee/actions/actions/workflows/lin-icx-d.yml)  |
 | Ubuntu 22.04 | Autotools | icx |  [![lin auto icx d](https://github.com/hyoklee/actions/actions/workflows/lin-auto-icx-d.yml/badge.svg)](https://github.com/hyoklee/actions/actions/workflows/lin-auto-icx-d.yml) |
