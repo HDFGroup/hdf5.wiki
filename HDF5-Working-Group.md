@@ -3,12 +3,18 @@
 ## Agenda
 * Release goings on
 * (Pseudo-)random numbers in HDF5
+* What do we do with the last HDfoo() functions?
 * Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
 
 ### Release goings on
 
 ### Pseudo-random numbers
 * See this PR: https://github.com/HDFGroup/hdf5/pull/4338
+
+### What do we do with the last few HDfoo() functions?
+* See this PR: https://github.com/HDFGroup/hdf5/pull/4347
+* Fake a POSIX/C system?
+* Make people remember which POSIX/C calls requires a prefix?
 
 ### Where to put helpful developer docs
 * This PR: https://github.com/HDFGroup/hdf5/pull/4339
