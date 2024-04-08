@@ -7,6 +7,7 @@
 * Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
 
 ### Release goings on
+* Release is TODAY 🎉 
 
 ### Pseudo-random numbers
 * See this PR: https://github.com/HDFGroup/hdf5/pull/4338
