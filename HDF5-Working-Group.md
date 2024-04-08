@@ -17,10 +17,9 @@
 * Fake a POSIX/C system?
 * Make people remember which POSIX/C calls requires a prefix?
 
-### Where to put helpful developer docs
+### Where to put helpful developer docs?
 * This PR: https://github.com/HDFGroup/hdf5/pull/4339
 * Moved the 'getting started' guide here: https://github.com/HDFGroup/hdf5/wiki/Getting-Started-with-HDF5-Development
-* Thoughts?
 
 # 4 April 2024
 
