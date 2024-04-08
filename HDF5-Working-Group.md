@@ -2,9 +2,13 @@
 
 ## Agenda
 * Release goings on
+* (Pseudo-)random numbers in HDF5
 * Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
 
-#### Release goings on
+### Release goings on
+
+### Pseudo-random numbers
+* See this PR: https://github.com/HDFGroup/hdf5/pull/4338
 
 ### Where to put helpful developer docs
 
@@ -14,7 +18,7 @@
 * Release goings on
 * Locking protocols discussion (Quincey Koziol)
 
-#### Release goings on
+### Release goings on
 
 ### Locking protocols discussion
 
