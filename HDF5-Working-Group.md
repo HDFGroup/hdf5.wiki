@@ -4,6 +4,10 @@
 * Release goings on
 * Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
 
+#### Release goings on
+
+### Where to put helpful developer docs
+
 # 4 April 2024
 
 ## Agenda
