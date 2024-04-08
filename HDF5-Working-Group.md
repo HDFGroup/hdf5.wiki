@@ -5,6 +5,7 @@
 * (Pseudo-)random numbers in HDF5
 * What do we do with the last HDfoo() functions?
 * Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
+* H5TRACE scheme removal
 
 ### Release goings on
 * Release is TODAY 🎉 
@@ -20,6 +21,9 @@
 ### Where to put helpful developer docs?
 * This PR: https://github.com/HDFGroup/hdf5/pull/4339
 * Moved the 'getting started' guide here: https://github.com/HDFGroup/hdf5/wiki/Getting-Started-with-HDF5-Development
+
+### H5TRACE scheme removal
+* See this PR: https://github.com/HDFGroup/hdf5/pull/4341
 
 # 4 April 2024
 
