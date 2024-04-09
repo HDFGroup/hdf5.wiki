@@ -1,3 +1,42 @@
+# GitHub-generated Source Code Packages
+
+They include hidden files.
+Please use our tarballs, not the auto-generated ones.
+
+https://github.com/orgs/community/discussions/6003
+
+
+# Oracle Linux 9.1 RPM Installation
+
+Install gfortran first.
+
+```dnf install gfortran```
+
+Otherwise, you get an error message
+
+```
+# rpm -i HDF5-1.14.4.2-1.x86_64.rpm
+error: Failed dependencies:
+        libgfortran.so.5()(64bit) is needed by HDF5-1.14.4.2-1.x86_64
+        libgfortran.so.5(GFORTRAN_8)(64bit) is needed by HDF5-1.14.4.2-1.x86_64
+```
+
+# WSL v1
+
+Both Debian and Kali fail `dt_arith` test.
+OpenSuse 15.2 hangs during configuration for both CMake & Autotools.
+
+# Windows H5DUMP-tfloatsattrs Test
+
+| OS    | Compiler | Mode    | Result |
+|-------|----------|---------|--------|
+| Win19 | MSVC     | Release | PASS   |
+| Win19 | MSVC     | Debug   | FAIL   |
+| Win22 | icx      | Release | FAIL   |
+| Win22 | icx      | Debug   | FAIL   |
+
+Win22 MSVC is fine for both Release and Debug modes.
+
 # MSYS2
 
 Build is fine with both CMake and Autotools. Tests fail.
