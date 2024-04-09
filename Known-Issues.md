@@ -1,3 +1,7 @@
+# Unsigned Binaries
+
+You may get warnings or be unable to run them without special privileges.
+
 # GitHub-generated Source Code Packages
 
 They include hidden files.
