@@ -1,5 +1,12 @@
 # HDF5 1.14.4
 
+Quick Summary:
+
+* Arch: amd64, arm64, armv7, i386, powerpc64, riscv64, s390x
+* OS: BSD (Free, Net, Open), Linux (Debian, Kali, Oracle, Suse, Ubuntu), Mac (11-14), Windows (9-10, Server 2019-2022, Cygwin, MINGW)
+* Compilers: AMD aocc, LLVM clang (13-18), gcc (7.5-13.2), Intel oneAPI icx, Microsoft Visual Studio cl, NVIDIA NVHPC nvc.
+
+
 ## Arch
 
 | Test | Status |
