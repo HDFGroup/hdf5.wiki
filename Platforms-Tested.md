@@ -3,11 +3,12 @@
 ## Overview
 
 * Arch: amd64, arm64, armv7, i386, powerpc64, riscv64, s390x
-* OS: BSD (Free, Net, Open), Linux (Debian, Kali, Oracle, Suse, Ubuntu), Mac (11-14), Windows (9-10, Server 2019-2022, Cygwin, MINGW)
+* OS: BSD (Free, Net, Open), Linux (CentOS, Debian, Fedora, Kali, Oracle, RedHat, Suse, Ubuntu), Mac (11-14), Windows (9-10, Server 2019-2022, Cygwin, MINGW, WSL)
 * Build: Autotools, CMake, Ninja, Spack, vcpkg
-* Compilers: AMD aocc, Android NDK/Apple/DevEco/LLVM clang, GNU gcc, Intel oneAPI icx, Microsoft Visual Studio cl, NVIDIA NVHPC nvc.
-* Languages: C++(clang++/g++), Java (jdk11-22), Fortran (gfortran/ifx/nvfortran)
-
+* Compiler: AMD aocc, Android NDK/Apple/DevEco/LLVM clang, GNU gcc, IBM XL C, Intel oneAPI icx, Microsoft Visual Studio cl, NVIDIA nvc, PGI C
+* Language: C++, Java, Fortran
+* Parallel: MPICH, OpenMPI
+* Distributed File System (read-only): AWS S3, HadoopFS, 
 
 ## Arch
 
