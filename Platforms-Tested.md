@@ -7,7 +7,7 @@
 * Build: Autotools, CMake, Ninja, Spack, vcpkg
 * Compiler: AMD aocc, Android NDK/Apple/DevEco/LLVM clang, GNU gcc, HPE cce, IBM XL C, Intel oneAPI icx, Microsoft Visual Studio cl, NVIDIA nvc, PGI C
 * Language: C++, Java, Fortran
-* Parallel: MPICH, MSPI, OpenMPI
+* Parallel: HPE Cray MPI, IBM Spectrum MPI, Intel MPI, MPICH, MSPI, NVHPC, OpenMPI
 * Distributed File System: AWS S3 (read-only), DAOS, HadoopFS (read-only)
 
 ## Arch
