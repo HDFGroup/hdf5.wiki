@@ -49,9 +49,9 @@ Build is fine with both CMake and Autotools. Tests fail.
 
 Test fails on VS 2019 clang-cl 12.0 during clean-up. MSVC is fine.
 
-# Android
+# Android & OpenHarmony
 
-NDK and OpenHarmony SDK can build HDF5 with CMake. Tests will fail.
+NDK and DevEco can build HDF5 with CMake. Tests will fail.
 
 # GCC MinGW64 Cross Compilation
 
