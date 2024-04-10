@@ -4,8 +4,9 @@ Quick Summary:
 
 * Arch: amd64, arm64, armv7, i386, powerpc64, riscv64, s390x
 * OS: BSD (Free, Net, Open), Linux (Debian, Kali, Oracle, Suse, Ubuntu), Mac (11-14), Windows (9-10, Server 2019-2022, Cygwin, MINGW)
+* Build: Autotools, CMake, Ninja, Spack, vcpkg
 * Compilers: AMD aocc, Android NDK/Apple/DevEco/LLVM clang, GNU gcc, Intel oneAPI icx, Microsoft Visual Studio cl, NVIDIA NVHPC nvc.
-* Languages: C++, Java (jdk11-12), Fortran (gfortran/ifx/nvfortran)
+* Languages: C++(clang++/g++), Java (jdk11-22), Fortran (gfortran/ifx/nvfortran)
 
 
 ## Arch
