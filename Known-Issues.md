@@ -6,7 +6,7 @@ It was tested 5 years ago. See [YouTube video](https://www.hdfgroup.org/solution
 
 You may get warnings or be unable to run them without special privileges.
 
-See 11-year-old (solution)[https://forum.hdfgroup.org/t/problems-installing-hdfview-2-9/2805/8] for macOS binaries.
+See 11-year-old [solution](https://forum.hdfgroup.org/t/problems-installing-hdfview-2-9/2805/8) for macOS binaries.
 
 # GitHub-generated Source Code Packages
 
