@@ -6,6 +6,7 @@
 * What do we do with the last HDfoo() functions?
 * Do we keep the 'getting started' guide and similar docs in the GitHub wiki or with the code?
 * H5TRACE scheme removal
+* H5E changes && "have threads" vs "have threadsafe" macros (Quincey Koziol)
 
 ### Release goings on
 * Release is TODAY 🎉 
@@ -24,6 +25,10 @@
 
 ### H5TRACE scheme removal
 * See this PR: https://github.com/HDFGroup/hdf5/pull/4341
+
+### H5E changes
+
+### "have threads" vs "have threadsafe" macros
 
 # 4 April 2024
 
