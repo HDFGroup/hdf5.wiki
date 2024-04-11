@@ -13,22 +13,31 @@
 
 ### Pseudo-random numbers
 * See this PR: https://github.com/HDFGroup/hdf5/pull/4338
+* Nobody had complaints
 
 ### What do we do with the last few HDfoo() functions?
 * See this PR: https://github.com/HDFGroup/hdf5/pull/4347
-* Fake a POSIX/C system?
-* Make people remember which POSIX/C calls requires a prefix?
+* We already demand C99, so those can be undecorated (Windows functions that take longs will be ifdef'd)
+* POSIX will keep HD prefixes
 
 ### Where to put helpful developer docs?
 * This PR: https://github.com/HDFGroup/hdf5/pull/4339
 * Moved the 'getting started' guide here: https://github.com/HDFGroup/hdf5/wiki/Getting-Started-with-HDF5-Development
+* Quincey says wiki is okay
+* Nobody else had comments
 
 ### H5TRACE scheme removal
 * See this PR: https://github.com/HDFGroup/hdf5/pull/4341
+* No complaints about removing H5TRACE
 
 ### H5E changes
+* Quincey wants to not incr/decr library error IDs
+* Maybe cache error IDs in a table?
+* Will require further investigation
 
 ### "have threads" vs "have threadsafe" macros
+* `H5_HAVE_THREADS` --> Has threads
+* `H5_HAVE_THREADSAFE` --> Has thread-safety (i.e., global lock)
 
 # 4 April 2024
 
