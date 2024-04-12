@@ -1,3 +1,14 @@
+# Perl Dependency
+
+`H5SHELL-test_flush_refresh` requires Perl for CTest.
+
+```
+/usr/local/bin/bash: /home/runner/work/actions/actions/hdf5-1.14.4/build/test/H5TEST/test_flush_refresh.sh: No such file or directory
+```
+
+For example, [FreeBSD 14.0 cmake package](https://www.freshports.org/devel/cmake) doesn't install perl5 package.
+
+
 # HadoopFS VFD
 
 It was tested 5 years ago. See [YouTube video](https://www.hdfgroup.org/solutions/hadoop-hdfs-hdf5-connector/).
