@@ -1,3 +1,17 @@
+# 18 April 2024
+
+## Agenda
+* Yay, release
+* C11 in develop
+* Issues, etc.
+
+### Yay, release
+
+### C11 in develop
+* Is it okay to require C11 in develop?
+
+### Issues, etc.
+
 # 11 April 2024
 
 ## Agenda
