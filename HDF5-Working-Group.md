@@ -4,13 +4,29 @@
 * Yay, release
 * C11 in develop
 * Issues, etc.
+* Revisions to the error package (H5E)
 
 ### Yay, release
+* It's out. Yay!
 
 ### C11 in develop
 * Is it okay to require C11 in develop?
+* Tentative yes, but we need a policy
+* Also need to figure out where we are going to test and debug big-endian code
 
 ### Issues, etc.
+* Not a lot going on
+* Let's get the H5Tconv refactoring in
+
+### Revisions to the error package (H5E)
+* NVidia thread-safety changes passing CI, PRs imminent
+* Trying to reduce H5I usage from H5E
+* H5E uses H5I for its data management, should revamp to store things in local data structures
+* Legit use cases for creating custom ID things (e.g., VOL connectors)
+* Will still use IDs, but only for public new classes that will be immediately converted to the internal things
+* So the public API will not change
+* Library internals should be refactored to avoid ID use internally, in general
+* Lifeboat says this is fine wrt what they are doing
 
 # 11 April 2024
 
