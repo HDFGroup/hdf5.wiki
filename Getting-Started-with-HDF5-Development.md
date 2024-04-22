@@ -423,11 +423,11 @@ The various combinations you are most likely to encounter:
 |`FUNC_ENTER_NOAPI`|Used when entering a private API call|
 |`FUNC_ENTER_PACKAGE`|Used when entering a package API call|
 
-There are also `_NO_INIT` flavors of some of these macros. These are usually
+There are also `_NOINIT` flavors of some of these macros. These are usually
 small utility functions that don't initialize the library, like
 `H5is_library_threadsafe()`. They are uncommon.
 
-You may also come across `_NO_FS` ("no function stack") flavors that don't push
+You may also come across `_NOFS` ("no function stack") flavors that don't push
 themselves on the stack. These are rare.
 
 For the most part, you will be using the `API`, `NOAPI`, and `PACKAGE` macros.
