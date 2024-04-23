@@ -157,6 +157,13 @@ The following tests FAILED:
 	105 - H5SHELL-test_swmr (Timeout)
 ```
 
+## NetBSD
+```
+The following tests FAILED:
+	 26 - H5TEST-dsets (Timeout)
+	106 - H5SHELL-test_swmr (Timeout)
+```
+
 # NVHPC 24.3
 
 `dt_arith` (debug & release) and `dtransform` (release) tests fail.
