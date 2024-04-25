@@ -2,9 +2,16 @@
 
 ## Agenda
 * PRs and such
+* Property lists (Lifeboat)
 
 #### PRs and such
-* 
+* FUNC_ENTER has some controversies and needs investigation
+* Others can go in after review requirements are met
+
+#### Property lists (Lifeboat)
+* Do we need to support modifying a property list class after properties exist? (yes)
+* Do we need to support deleting properties from a class? (maybe)
+* Existing library is buggy in that properties can be deleted from a property list class and this will affect existing property lists (John Mainzer will file an issue)
 
 # 18 April 2024
 
