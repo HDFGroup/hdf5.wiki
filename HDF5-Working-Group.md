@@ -1,3 +1,9 @@
+# 3 May 2024
+
+## Agenda
+* PRs and such
+* Is it okay to allocate file space when there is a null dataspace?
+
 # 25 April 2024
 
 ## Agenda
