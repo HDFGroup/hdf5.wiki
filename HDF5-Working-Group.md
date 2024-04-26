@@ -2,7 +2,7 @@
 
 ## Agenda
 * PRs and such
-* Is it okay to allocate file space when there is a null dataspace?
+* Is it okay to allocate file space when there is a null dataspace (https://forum.hdfgroup.org/t/getting-error-invalid-dataset-size-likely-file-corruption/12246)?
 
 # 25 April 2024
 
