@@ -10,7 +10,7 @@
 * I'll send a Zoom link to everyone who is on the existing Teams invite list
 
 ### PRs and such
-* FUNC_ENTER open PR
+* FUNC_ENTER open PR (#4426)
 
 # 3 May 2024
 
