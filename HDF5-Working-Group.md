@@ -1,5 +1,16 @@
 # 10 May 2024
+
+## Agenda
+* Move to Zoom (starting next week)
 * PRs and such
+
+### Move to Zoom (starting next week)
+* Moving to Zoom so it's easier for outside people to join
+* Agenda will be listed here and announced on the forum on Mondays
+* I'll send a Zoom link to everyone who is on the existing Teams invite list
+
+### PRs and such
+* FUNC_ENTER open PR
 
 # 3 May 2024
 
