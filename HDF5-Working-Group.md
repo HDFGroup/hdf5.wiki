@@ -18,7 +18,6 @@
 * Will be looking at other projects to get some ideas for how to better manage the HDF5 community
 
 ### PRs and such
-* FUNC_ENTER open PR (#4426)
 * Do we check in generated files? (#4453, which commits newly-added, generated files) - Quincey suggests having a script to generate the files as a convenience
 * Should the codestack removal go to 1.14? (#4454) - No strong feelings, definitely broken and nobody complained, just a configure change, let's remove
 
