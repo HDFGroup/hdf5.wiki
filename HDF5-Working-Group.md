@@ -8,9 +8,12 @@
 * Moving to Zoom so it's easier for outside people to join
 * Agenda will be listed here and announced on the forum on Mondays
 * I'll send a Zoom link to everyone who is on the existing Teams invite list
+* Might use one of the meetings per month for the filter working group
 
 ### PRs and such
 * FUNC_ENTER open PR (#4426)
+* Do we check in generated files? (#4453, which commits newly-added, generated files)
+* Should the codestack removal go to 1.14? (#4454)
 
 # 3 May 2024
 
