@@ -1,11 +1,12 @@
-# 10 May 2024
+# 3 May 2024
 
 ## Agenda
 * Move to Zoom (starting next week)
 * Governance!
 * PRs and such
 * Let's chat about removing Autotools support
-* Discuss locking protocol for multithreaded concurrency planning
+* Is it okay to allocate file space when there is a null dataspace (https://forum.hdfgroup.org/t/getting-error-invalid-dataset-size-likely-file-corruption/12246)?
+* Discuss locking protocol for multithreaded concurrency
 
 ### Move to Zoom (starting next week)
 * Moving to Zoom so it's easier for outside people to join
@@ -18,23 +19,22 @@
 
 ### PRs and such
 * FUNC_ENTER open PR (#4426)
-* Do we check in generated files? (#4453, which commits newly-added, generated files)
-* Should the codestack removal go to 1.14? (#4454)
+* Do we check in generated files? (#4453, which commits newly-added, generated files) - Quincey suggests having a script to generate the files as a convenience
+* Should the codestack removal go to 1.14? (#4454) - No strong feelings, definitely broken and nobody complained, just a configure change, let's remove
 
 ### Removing Autotools support
 * Supporting two build systems is a lot of work
 * libtool is a mess and requires sed hacks to fix linker options (#4448)
 * How much screaming will there be if we drop the Autotools in the next major version of the library?
+* What about Ubuntu, etc.?
+* Look for complaints in the forum
 
+### Is it okay to allocate file space when there is a null dataspace
+* An oversight, nothing gets allocated at zero bytes
+* Need to update the docs
 
 ### Discuss locking protocol for multithreaded concurrency planning
 *
-
-# 3 May 2024
-
-## Agenda
-* PRs and such
-* Is it okay to allocate file space when there is a null dataspace (https://forum.hdfgroup.org/t/getting-error-invalid-dataset-size-likely-file-corruption/12246)?
 
 # 25 April 2024
 
