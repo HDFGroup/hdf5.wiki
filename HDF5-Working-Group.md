@@ -4,6 +4,7 @@
 * Move to Zoom (starting next week)
 * PRs and such
 * Let's chat about removing Autotools support
+* Discuss locking protocol for multithreaded concurrency planning
 
 ### Move to Zoom (starting next week)
 * Moving to Zoom so it's easier for outside people to join
@@ -20,6 +21,10 @@
 * Supporting two build systems is a lot of work
 * libtool is a mess and requires sed hacks to fix linker options (#4448)
 * How much screaming will there be if we drop the Autotools in the next major version of the library?
+
+
+### Discuss locking protocol for multithreaded concurrency planning
+*
 
 # 3 May 2024
 
