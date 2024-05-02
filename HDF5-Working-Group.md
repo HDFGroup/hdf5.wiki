@@ -3,6 +3,7 @@
 ## Agenda
 * Move to Zoom (starting next week)
 * PRs and such
+* Let's chat about removing Autotools support
 
 ### Move to Zoom (starting next week)
 * Moving to Zoom so it's easier for outside people to join
@@ -14,6 +15,11 @@
 * FUNC_ENTER open PR (#4426)
 * Do we check in generated files? (#4453, which commits newly-added, generated files)
 * Should the codestack removal go to 1.14? (#4454)
+
+### Removing Autotools support
+* Supporting two build systems is a lot of work
+* libtool is a mess and requires sed hacks to fix linker options (#4448)
+* How much screaming will there be if we drop the Autotools in the next major version of the library?
 
 # 3 May 2024
 
