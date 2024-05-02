@@ -2,6 +2,7 @@
 
 ## Agenda
 * Move to Zoom (starting next week)
+* Governance!
 * PRs and such
 * Let's chat about removing Autotools support
 * Discuss locking protocol for multithreaded concurrency planning
@@ -11,6 +12,9 @@
 * Agenda will be listed here and announced on the forum on Mondays
 * I'll send a Zoom link to everyone who is on the existing Teams invite list
 * Might use one of the meetings per month for the filter working group
+
+### Governance
+* Will be looking at other projects to get some ideas for how to better manage the HDF5 community
 
 ### PRs and such
 * FUNC_ENTER open PR (#4426)
