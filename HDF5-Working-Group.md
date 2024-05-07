@@ -1,4 +1,14 @@
-# 3 May 2024
+The HDF5 Working Group meets weekly, on Thursdays at 10 am Central time. This meeting is for HDF5 library developers and anyone is welcome to attend. The purpose of this meeting is to discuss HDF5 library development. It is NOT intended for providing technical support.
+
+Zoom link: https://us06web.zoom.us/j/89601195963
+
+The agenda and any cancellations will be posted below and on the forum, usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
+
+# 9 May 2024
+* Make sure everyone can connect to Zoom
+* PRs and such
+
+# 2 May 2024
 
 ## Agenda
 * Move to Zoom (starting next week)
