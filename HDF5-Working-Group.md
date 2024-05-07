@@ -2,7 +2,7 @@ The HDF5 Working Group meets weekly, on Thursdays at 10 am Central time. This me
 
 Zoom link: https://us06web.zoom.us/j/89601195963
 
-The agenda and any cancellations will be posted below and on the forum, usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
+The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
 # 9 May 2024
 * Make sure everyone can connect to Zoom
