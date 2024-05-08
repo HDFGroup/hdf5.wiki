@@ -7,6 +7,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 9 May 2024
 * Make sure everyone can connect to Zoom
 * PRs and such
+* Does it make sense to allow specifying member names for real and imaginary part of complex numbers?
 * When/if C11 is moved to, alignment checking of C types in library can be replaced with _Alignof(type) / alignof(type) (latter removed in C23)
 
 # 2 May 2024
