@@ -5,6 +5,8 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
 # 9 May 2024
+
+## Agenda
 * Make sure everyone can connect to Zoom
 * Complex number datatype creation API
   * Does it make sense to allow specifying member names for real and imaginary part of complex numbers and store that in the file?
@@ -12,6 +14,33 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * When/if C11 is moved to, alignment checking of C types in library can be replaced with _Alignof(type) / alignof(type) (latter removed in C23)
 * Additional locking discussion (Quincey Koziol)
 * PRs and such
+
+### Complex number datatype discussion
+* Does it make sense to allow specifying member names for real and imaginary part of complex numbers and store that in the file?
+  * Use case is mainly display
+  * Could be contentious
+  * Might be better to push this to the tools
+* Should we design the API to allow different datatypes for real and imaginary part, based on forum discussion?
+  * Is there a compelling use case for this?
+* Jordan will push the feature to a branch soon
+* Could make complex numbers a datatype class and select between cartesian/polar
+* Alternatively, just support C complex type (like how the rest of the library basically works)
+
+### When/if C11 is moved to, alignment checking of C types in library can be replaced with _Alignof(type) / alignof(type) (latter removed in C23)
+* It makes sense to allow this when we move to C11 (in next major version?)
+
+### Climate workshop (Elena)
+* Switched to Zarr from HDF5 due to lack of SWMR
+* LZ4 filter function issues - chunk can't be uncompressed directly
+
+### Zarr discussion
+* Need to address MT, etc. concerns
+* We should support FP8, which Zarr does not
+
+### Additional locking discussion (Quincey Koziol)
+* Sent along a doc (in chat)
+
+### PRs and such
 
 # 2 May 2024
 
