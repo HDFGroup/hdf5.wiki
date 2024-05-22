@@ -7,7 +7,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 23 May 2024
 
 ## Agenda
-* Nothing currently
+* Clean out PR queue
 
 # 16 May 2024 - CANCELLED (no agenda items)
 
