@@ -14,6 +14,22 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 ## Agenda
 * Clean out PR queue
 
+## Actions
+
+NOTE: In general, PRs that will never be merged but contain useful ideas should be closed and an issue/discussion created instead. PRs that are a work in progress, are under active development, and should not be merged until important changes have been made should be marked draft while the work takes place. Everything else in the PR list should be ready for review and possible merging.
+
+* 1387 - (H5T optimization) - This PR will never be merged and was being kept as a reminder to investigate the useful bits of the PR. We will close it and create an issue.
+* 3505 - (HDoff_t) - This PR or an equivalent will be merged before June. It cannot go to 1.14 since it's an API change (which will be unversioned). Needs better docs and probably an issue to ensure docs are correct in next major release.
+* 4171 - (NVHPC update) - Will remain open while we investigate why long double conversions are failing.
+* 4266 - (uninit H5T memory) - Close and create an issue. Needs to be fundamentally fixed elsewhere.
+* 4315 - (datatype precision overflow) - Leave open. Needs minor tweaks.
+* 4347 - (vasprintf) - Leave open. Will be converted to use HD prefix.
+* 4469 - (big threading PR) - Needs review. Copyright okay now.
+* 4475 - (pause error checking) - Okay to review and merge. Needs an issue to update the docs, especially the VOL connector author guide. Also probably needs VOL connector upgrades. Might be a 2.0 thing.
+* 4487 - (zlib-ng) - Can remain open while we investigate the test failure.
+* 4488 - (URLs) - Can remain open as a draft but needs a plan for resolution.
+* 4500 - (CMake UNITY_BUILD) - Review and merge.
+
 # 16 May 2024 - CANCELLED (no agenda items)
 
 # 9 May 2024
