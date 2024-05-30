@@ -9,6 +9,23 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 ## Agenda
 * CMake discussion
 
+## Plan
+
+See: https://forum.hdfgroup.org/t/community-input-hdf5-cmake-overhaul/12364/2
+
+For HDF5 1.14.5, we’re planning on overhauling our CMake build code, to bring it more in line with modern CMake conventions.
+
+We’re still putting together our assessment/plan, but we’d like to:
+
+* Consolidate and reorganize the existing CMake code, to make things easier to understand and find
+* Move to “modern CMake”
+     * Convert macros to functions
+     * Add additional functions to avoid code duplication
+* Ensure parity with the Autotools
+* Add verification/testing to CI to ensure builds are correct
+* Add documentation
+
+
 # 23 May 2024
 
 ## Agenda
