@@ -25,6 +25,10 @@ We’re still putting together our assessment/plan, but we’d like to:
 * Add verification/testing to CI to ensure builds are correct
 * Add documentation
 
+## Useful "modern CMake" links
+
+* A brief introduction to modern CMake: https://cliutils.gitlab.io/modern-cmake/
+* And here's an example video about modern CMake, in case you prefer to listen/watch: https://www.youtube.com/watch?v=mn1ZnO3MtVk&t=12s&ab_channel=NDCConferences
 
 # 23 May 2024
 
