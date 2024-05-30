@@ -51,6 +51,7 @@ We’re still putting together our assessment/plan, but we’d like to:
 * Might bump some library defaults (e.g., to better work in the cloud)
 * Could make minor API changes (e.g., #3505 HDoff_t change)
 * Should think about bumping the minimum CMake version to get workflows (3.25?)
+* Might also think about making some build system changes (drop obsolete things, rename for consistency)
 * Probably not move to C11 to make the upgrade path easier, but maybe bump develop to C11 after creating the 1.16 branch
 * Would try to make upgrading from 1.14.x as easy as possible
 * Would no longer support 1.14.x (so 1.14.4 would be the last 1.14 release)
