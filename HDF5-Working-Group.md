@@ -39,6 +39,7 @@ We’re still putting together our assessment/plan, but we’d like to:
     * Could avoid making problems worse when library state gets corrupted
     * Concurrency is the driving force for this
 * Would be mid-way in impact between assert/abort and just returning an error code
+* Could be implemented easily via a global "poisoned" variable that is checked on API entry
 * Consensus is "maybe, but let's think about it"
 * Should probably be off by default, at least in release builds
 * We should set up an RFC/PIP process for HDF5 so things like this can be documented and discussed
