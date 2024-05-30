@@ -9,7 +9,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 ## Agenda
 * CMake discussion
 
-## Plan
+## CMake Plan
 
 See: https://forum.hdfgroup.org/t/community-input-hdf5-cmake-overhaul/12364/2
 
