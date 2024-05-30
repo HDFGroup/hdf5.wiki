@@ -9,6 +9,8 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 ## Agenda
 * CMake discussion
 * Poisoning discussion
+* Should we have an HDF5 1.16.0 release in the fall?
+* What do we do about the C++ wrappers?
 
 ## CMake Plan
 
@@ -32,7 +34,30 @@ We’re still putting together our assessment/plan, but we’d like to:
 * And here's an example video about modern CMake, in case you prefer to listen/watch: https://www.youtube.com/watch?v=mn1ZnO3MtVk&t=12s&ab_channel=NDCConferences
 
 ## Poisoning discussion
-*
+* Adding a way to "poison" the library so subsequent API calls will just fail and not mutate state
+    * Helpful for debugging
+    * Could avoid making problems worse when library state gets corrupted
+    * Concurrency is the driving force for this
+* Would be mid-way in impact between assert/abort and just returning an error code
+* Consensus is "maybe, but let's think about it"
+* Should probably be off by default, at least in release builds
+* We should set up an RFC/PIP process for HDF5 so things like this can be documented and discussed
+
+## HDF5 1.16.0 in fall 2024
+* Complex number support requires bumping a datatype version number and that should happen in a major release
+* Should we do a major release (probably 1.16.0) in the fall to get complex number support out?
+* Tentative 'yes' and we'll start planning (more news at the June 3 Call the Doctor)
+* Might bump some library defaults (e.g., to better work in the cloud)
+* Could make minor API changes (e.g., #3505 HDoff_t change)
+* Should think about bumping the minimum CMake version to get workflows (3.25?)
+* Probably not move to C11 to make the upgrade path easier, but maybe bump develop to C11 after creating the 1.16 branch
+* Would try to make upgrading from 1.14.x as easy as possible
+* Would no longer support 1.14.x (so 1.14.4 would be the last 1.14 release)
+
+## C++ Wrappers?
+* These have lagged far behind the library, feature-wise
+* Do we update them or deprecate and eventually remove them? There are header-only C++ wrappers that provide a more modern interface (not maintained by HDFG)
+* We'll ask the community (forum posts, CtD, state-of-HDF5 talks)
 
 # 23 May 2024
 
