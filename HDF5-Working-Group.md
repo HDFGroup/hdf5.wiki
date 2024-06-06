@@ -4,6 +4,16 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 6 June 2024
+
+## Agenda
+* Poisoning errors discussion (Nvidia)
+* Wrapping user callbacks (Nvidia)
+
+### Poisoning errors discussion (Nvidia)
+
+### Wrapping user callbacks (Nvidia)
+
 # 30 May 2024
 
 ## Agenda
