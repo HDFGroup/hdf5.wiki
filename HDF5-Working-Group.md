@@ -10,9 +10,32 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * Poisoning errors discussion (Nvidia)
 * Wrapping user callbacks (Nvidia)
 
-### Poisoning errors discussion (Nvidia)
+### Poisoning errors discussion
+* NOTE: This is all tentative and work in progress
+* Would allow assert-like behavior in production builds
+* Would add "poisoned" checks to public API calls via the FUNC_ENTER macros
+* Would prevent library state change when poisoned
+* Would simply return the error value (with no error stack, since creating error stacks changes library state)
+* Might want a mechanism to switch between abort() and returning an error
+* HPOISON; macro would poison the library
+* H5is_library_poisoned() call would return poison/not poisoned state w/o changing library state (just returns a global var)
+* Is this really necessary?
+     * Might be useful when we can't rebuild the library
+     * No obvious driver for this
+     * Adds complexity
+* It would be nice to see other examples of poisoning in a library or have pointers to other discussions
+* Would probably be difficult to apply consistently in the library
 
-### Wrapping user callbacks (Nvidia)
+### Wrapping user callbacks
+* Needed when a callback can leave the library (not internal callbacks)
+* Hard to differentiate when we are doing library vs external calls
+    * Adds a performance hit when we are doing internal calls
+    * e.g., VOL callbacks
+* Add H5_BEFORE/AFTER_USER_CB() macros
+    * No-ops when not a concurrency-safe library
+* Add H5TS_user_cb_prepare()
+* ~150 places "callback points"
+* ~300 places where we need the macros
 
 # 30 May 2024
 
