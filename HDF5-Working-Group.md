@@ -7,15 +7,23 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 27 June 2024
 
 ## Agenda
-* Git submodules - okay or no? (see #4604, which would bring in Doxygen Awesome - https://jothepro.github.io/doxygen-awesome-css/) (Dana)
+* Git submodules - okay or no? (Dana)
 * A PEP-like process for library modifications (Dana)
 * Safely initializing global variables in MT-HDF5 (Quincey)
 
 ### Git submodules
-*
+* PR #4604 would bring in Doxgygen Awesome and the recommended way to do this is via a submodule
+* Submodules can be difficult for people new to them
+    * We probably wouldn't ever modify the code in the submodule so it'd be less of a burden
+    * The only thing we'd ever have to do is update the target to point to newer versions (and there might be actions that keep it in sync, like dependabot)
+* Definitely need to update the docs and alert/educate developers
 
 ### HDF5 PEPs - HEPs?
-*
+* PEP 1 describes the process (https://peps.python.org/pep-0001/)
+* They also have a coding style PEP (https://peps.python.org/pep-0008/)
+* They have a lot of infrastructure in their peps repo that we could probably modify (https://github.com/python/peps)
+* I mainly want to use the PEP concept and infrastructure, but modify the governance to suit our project (so no intention to bring over unmodified)
+* I want to announce this at the HUG, so we have a month to argue about specifics
 
 ### Initializing global state
 *
