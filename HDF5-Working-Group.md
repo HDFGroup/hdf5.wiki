@@ -17,6 +17,8 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * Starts July 11th
 * Will announce on the forum and my Call the Doctor session next week
 * I'll email anyone who expressed interest at the last HUG (sadly, that session was not recorded)
+* Dana will send a link to the original filter working group whitepaper from 10+ years ago
+* Let's change the name to External Plugin Working Group and cover VOL connectors, VFDs, and filters
 
 ### Git submodules
 * PR #4604 would bring in Doxgygen Awesome and the recommended way to do this is via a submodule
@@ -24,6 +26,8 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
     * We probably wouldn't ever modify the code in the submodule so it'd be less of a burden
     * The only thing we'd ever have to do is update the target to point to newer versions (and there might be actions that keep it in sync, like dependabot)
 * Definitely need to update the docs and alert/educate developers
+* (Jordan) CMake can pull things for you. Best for things that rarely change.
+* DECISION: Let's just copy the files over. There are not a lot.
 
 ### HDF5 PEPs - HEPs?
 * PEP 1 describes the process (https://peps.python.org/pep-0001/)
@@ -31,10 +35,12 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * They have a lot of infrastructure in their peps repo that we could probably modify (https://github.com/python/peps)
 * I mainly want to use the PEP concept and infrastructure, but modify the governance to suit our project (so no intention to bring over unmodified)
 * I want to announce this at the HUG, so we have a month to argue about specifics
+* Aleksandar suggests we use Markdown instead of rst (there are also fancier versions of Markdown)
+* We'll need to see how the PEP docs handle more complicated documents (is rst good enough?)
+* John Mainzer suggests we talk to the PEP guys to see what works and what does not (Aleksandar has some experience here)
 
 ### Initializing global state
 *
-
 
 # 20 June 2024 - NO MEETING
 
