@@ -7,9 +7,16 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 27 June 2024
 
 ## Agenda
+* Filter plugin working group
 * Git submodules - okay or no? (Dana)
 * A PEP-like process for library modifications (Dana)
 * Safely initializing global variables in MT-HDF5 (Quincey)
+
+### Filter plugin working group
+* The 2nd HDF5 WG meeting of the month will be the Filter Plugin Working Group (no other business that meeting)
+* Starts July 11th
+* Will announce on the forum and my Call the Doctor session next week
+* I'll email anyone who expressed interest at the last HUG (sadly, that session was not recorded)
 
 ### Git submodules
 * PR #4604 would bring in Doxgygen Awesome and the recommended way to do this is via a submodule
