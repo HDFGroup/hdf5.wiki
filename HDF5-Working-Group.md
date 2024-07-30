@@ -4,6 +4,12 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 8 August 2024 - NO MEETING (Staff vacations)
+
+# 1 August 2024 - NO MEETING (Staff vacations)
+
+# 25 July 2024 - NO MEETING (ESIP)
+
 # 18 July 2024 - [Plugin working group](https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group)
 
 # 11 July 2024 - NO MEETING
