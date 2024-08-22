@@ -14,9 +14,11 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * Still targeting late September
 * Any changes need to be in by Sep 13th
 * Pre-release the following week - PLEASE TEST!
+* There are some issues with MacOS signing, but these should be resolved before the release
 
 ### Structured Chunk Changes
-*
+* Everyone should look at the structured chunk RFC, RM entries, file format changes, etc. (link above)
+* We'll discuss in two weeks (Sept 5)
 
 # 8 August 2024 - NO MEETING (Staff vacations)
 
