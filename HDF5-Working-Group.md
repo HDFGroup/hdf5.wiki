@@ -4,6 +4,12 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 22 August 2024
+
+## Agenda
+* Anything critical for the 1.14.5 release?
+* Introduce changes for structured chunks (Lifeboat LLC) https://gamma.hdfgroup.org/ftp/pub/outgoing/vchoi/SPARSE/H5.format.html#ChangesForStructChunk
+
 # 8 August 2024 - NO MEETING (Staff vacations)
 
 # 1 August 2024 - NO MEETING (Staff vacations)
