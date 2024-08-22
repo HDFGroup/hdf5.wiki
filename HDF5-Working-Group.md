@@ -10,6 +10,14 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * Anything critical for the 1.14.5 release?
 * Introduce changes for structured chunks (Lifeboat LLC) https://gamma.hdfgroup.org/ftp/pub/outgoing/vchoi/SPARSE/H5.format.html#ChangesForStructChunk
 
+### 1.14.5 release
+* Still targeting late September
+* Any changes need to be in by Sep 13th
+* Pre-release the following week - PLEASE TEST!
+
+### Structured Chunk Changes
+*
+
 # 8 August 2024 - NO MEETING (Staff vacations)
 
 # 1 August 2024 - NO MEETING (Staff vacations)
