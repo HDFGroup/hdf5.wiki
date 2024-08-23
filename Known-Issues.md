@@ -171,9 +171,10 @@ The following tests FAILED:
 
 ## Autotools
 
-make check fails:
+make check fails for 1.14.4-3:
 
 `Testing hard signed char -> long double conversions                   Command terminated by signal 11`
+This is fixed in develop.
 
 # Flang and LFortran
 
