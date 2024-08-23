@@ -166,7 +166,14 @@ The following tests FAILED:
 
 # NVHPC 24.x
 
+## CMake
 `dt_arith` (debug & release) and `dtransform` (release) tests fail on 24.3 and 24.7.
+
+## Autotools
+
+make check fails:
+
+`Testing hard signed char -> long double conversions                   Command terminated by signal 11`
 
 # Flang and LFortran
 
