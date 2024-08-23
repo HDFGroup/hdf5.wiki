@@ -164,9 +164,9 @@ The following tests FAILED:
 	106 - H5SHELL-test_swmr (Timeout)
 ```
 
-# NVHPC 24.3
+# NVHPC 24.x
 
-`dt_arith` (debug & release) and `dtransform` (release) tests fail.
+`dt_arith` (debug & release) and `dtransform` (release) tests fail on 24.3 and 24.7.
 
 # Flang and LFortran
 
