@@ -4,6 +4,23 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 12 September 2024
+
+This is an HDF5 Plugin Working Group meeting
+
+Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group
+
+# 05 September 2024
+
+## Agenda
+* 1.14.5 release
+* Structured chunk discussion (follow-up from 22 Aug meeting)
+
+# 29 August 2024
+
+## Agenda
+* 1.14.5 release
+
 # 22 August 2024
 
 ## Agenda
