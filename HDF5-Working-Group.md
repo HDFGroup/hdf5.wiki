@@ -4,6 +4,12 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 19 September 2024
+
+## Agenda
+* 1.14.5 Release
+* Discuss H5Tset_size() behavior in complex number PR
+
 # 12 September 2024
 
 This is an HDF5 Plugin Working Group meeting
@@ -15,11 +21,46 @@ Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-G
 ## Agenda
 * 1.14.5 release
 * Structured chunk discussion (follow-up from 22 Aug meeting)
+* H5Tset_size discussion
 
 # 29 August 2024
 
 ## Agenda
 * 1.14.5 release
+* Structured chunk "working group"
+* Improved docs/website
+* oss-fuzz action discussion (#4784)
+* CMake examples threads detection
+* Mac OS dmg construction CI issue
+
+### 1.14.5 release
+* Still targeting late September
+* Any changes need to be in by Sep 13th
+* Pre-release the following week - PLEASE TEST!
+* There are some issues with MacOS signing, but these should be resolved before the release
+* ttsafe failures are develop only and will not move to 1.14
+
+### Structured chunk work
+* Small working group will meet next week to discuss some ideas, will present findings during next week's HDF5 WG
+
+### Docs website
+* Should be ready to go today (please review #4718)
+
+### oss-fuzz
+* Testing sanitizers in CI is a great idea
+* Weird that we have known sanitizer errors, but the sanitizer checks pass
+* Should not run oss-fuzz as a part of CI
+
+### Make examples threads detection
+* PR #4746
+* Confusing logic
+* Spirited discussion, but we should just remove this for now since there are no examples with threads
+* Should also rename HDF_ variables to HDF5_EXAMPLES_ for clarity
+
+### Mac OS CI failures
+* Probably due to concurrent detach of dmg volume & dmg action finishing up
+* Can possibly replace dmg tool with a script that retries
+* https://gitlab.kitware.com/cmake/cmake/-/issues/19517
 
 # 22 August 2024
 
