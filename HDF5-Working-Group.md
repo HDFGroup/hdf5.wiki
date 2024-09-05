@@ -23,6 +23,15 @@ Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-G
 * Structured chunk discussion (follow-up from 22 Aug meeting)
 * H5Tset_size discussion
 
+### 1.14.5 release
+*
+
+### Structured chunk discussion
+*
+
+### H5Tset_size discussion
+*
+
 # 29 August 2024
 
 ## Agenda
