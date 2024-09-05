@@ -24,7 +24,11 @@ Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-G
 * H5Tset_size discussion
 
 ### 1.14.5 release
-*
+* Still targeting late September
+* Any changes need to be in by Sep 13th (NEXT FRIDAY)
+* Pre-release the following week - PLEASE TEST!
+* There are some issues with MacOS signing, but these should be resolved before the release
+* ttsafe failures are develop only and will not move to 1.14
 
 ### Structured chunk discussion
 *
