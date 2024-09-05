@@ -27,11 +27,22 @@ Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-G
 * Still targeting late September
 * Any changes need to be in by Sep 13th (NEXT FRIDAY)
 * Pre-release the following week - PLEASE TEST!
-* There are some issues with MacOS signing, but these should be resolved before the release
+* There are some issues with MacOS signing w/ plugins, but these should be resolved before the release
+* Allen says HDF4 dmg files work and people should test
 * ttsafe failures are develop only and will not move to 1.14
+* Elena says:
+   * Broken links
+   * Missing docs (subfiling, etc.)
 
 ### Structured chunk discussion
-*
+* Don't bump B-tree, etc. versions (only messages change)
+* There is no new layout. Storage is still chunked. Only need to revise the chunked storage.
+  * "Typo" in that final chunk dimension is datatype size (NEEDS TO BE DOCUMENTED)
+  * Chunked storage property needs a version number field
+  * Probably need to think more about the layout property
+  * Some discussion about locality of sparse chunk descriptions in the file format doc (Quincey argues it needs to be closer to the structured chunk property section)
+  * Much discussion about checksums, mandatory vs optional, metadata vs data, etc. - needs more discussion
+  * Next discussion on October 10th
 
 ### H5Tset_size discussion
 *
