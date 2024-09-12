@@ -6,15 +6,17 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 
 # 19 September 2024
 
-## Agenda
-* 1.14.5 Release
-* Discuss H5Tset_size() behavior in complex number PR
-
-# 12 September 2024
-
 This is an HDF5 Plugin Working Group meeting
 
 Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group
+
+
+# 12 September 2024
+
+## Agenda
+
+* 1.14.5 Release
+* Discuss H5Tset_size() behavior in complex number PR
 
 # 05 September 2024
 
