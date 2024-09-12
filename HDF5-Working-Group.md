@@ -16,7 +16,9 @@ Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-G
 ## Agenda
 
 * 1.14.5 Release
+  * Docs are a mess. Need to fix.
 * Discuss H5Tset_size() behavior in complex number PR
+  * Decision: Disable H5Tset_size() for array, complex, and variable-length datatypes.
 
 # 05 September 2024
 
