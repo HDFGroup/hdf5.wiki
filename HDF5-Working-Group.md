@@ -15,9 +15,24 @@ So we'll also discuss the 1.14.5 release
 ## Agenda
 * Any show-stoppers for the release?
 * Quincey wanted to discuss this PR: https://github.com/HDFGroup/hdf5/pull/4856
+* Should we replace our ancient Perl scripts with Python?
 
 ## Notes
-
+* Not aware of any 1.14.5 issues
+  * There was a minor Windows issue and this was fixed (still needs to go into 1.14 and 1.14.5)
+  * ttsafe still has problems on slow machines, even with the latest patch
+  * Some minor issues, but nothing that would hold the release (will be a release note)
+* PR #4856
+  * Some nice VOL cleanup, very reasonable, needs review
+* Other PRs
+  * Neil's #4843 - adapts the external dataset code to use the sec2 VFD trick for dealing with torn I/O
+* Python vs Perl
+  * This is fine if someone wants to donate their time
+  * It'd be nice to also replace the shell scripts with Python (assuming we keep the Autotools)
+* Misc issues
+  * NVHPC has dt_arith problems with long doubles (Quincey/Nvidia will investigate)
+  * Java tests may be encountering uncaught failures
+  * Quincey says he's seen problems with gcc 14 and MacOS
 
 # 12 September 2024
 
