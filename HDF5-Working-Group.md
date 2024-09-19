@@ -6,9 +6,17 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 
 # 19 September 2024
 
-This is an HDF5 Plugin Working Group meeting
+This was originally intended as an HDF5 Plugin Working Group meeting, though there is only one action item
 
 Agenda here: https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group
+
+So we'll also discuss the 1.14.5 release
+
+## Agenda
+* Any show-stoppers for the release?
+* Quincey wanted to discuss this PR: https://github.com/HDFGroup/hdf5/pull/4856
+
+## Notes
 
 
 # 12 September 2024
