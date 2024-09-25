@@ -4,6 +4,11 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 26 September 2024
+
+Dana is out at <a href="https://indico.esrf.fr/event/114/">NOBUGS 2024</a> this week so Neil Fortner will host this meeting.
+
+## Agenda 
 # 19 September 2024
 
 This was originally intended as an HDF5 Plugin Working Group meeting, though there is only one action item
