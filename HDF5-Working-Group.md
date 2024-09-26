@@ -19,6 +19,9 @@ Dana is out at <a href="https://indico.esrf.fr/event/114/">NOBUGS 2024</a> this 
    * Tell user: "don't do that." 
    * See documentation in develop: <a href="https://github.com/HDFGroup/hdf5/blob/develop/doc/threadsafety-warning.md">https://github.com/HDFGroup/hdf5/blob/develop/doc/threadsafety-warning.md</a>
    * Goes in 1.14.5, needs to be in release notes.
+* Sparse chunk API - Elena and Quincey have discussion items. Need to firm up schedule. Neil will follow-up. 
+* File Format - Elena will have discussion items and will work with Dana to add to agenda.
+* Plug-in Working Group meeting on 3rd Thursday - October 17
 
 
 # 19 September 2024
