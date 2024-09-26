@@ -9,8 +9,15 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 Dana is out at <a href="https://indico.esrf.fr/event/114/">NOBUGS 2024</a> this week so Neil Fortner will host this meeting.
 
 ## Agenda 
-* 
+* 1.14.5 is available for testing. See <a href="https://forum.hdfgroup.org/t/hdf5-1-14-5-pre-release-available-for-testing/12677/1">forum post.</a>
 *
+
+## Notes
+* 1.14.5 is available for testing. See <a href="https://forum.hdfgroup.org/t/hdf5-1-14-5-pre-release-available-for-testing/12677/1">forum post.</a>
+* Quincey (with Matt): Thread safety shut down issues - potentially active threads that interacted w/library and acquired resources of some sort and are potentially executing when library is attempting to shut down. Issues: 
+* * what if thread is executing and has any file related resources (assume holding dirty metadata--lots of special cases there) if the process dies, we'll have a corrupted file. How to get the data to the file safely so it doesn't corrupt? 
+
+
 
 # 19 September 2024
 
