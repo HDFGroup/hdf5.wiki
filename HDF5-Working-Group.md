@@ -4,13 +4,25 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 10 October 2024 - [Plugin working group](https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group)
+
+# 3 October 2024
+
+## Agenda
+* 1.14.5 release
+  * DMG issues
+* The 1.16.0 branch has been created
+* VOL cleanup PR - https://github.com/HDFGroup/hdf5/pull/4856
+* Tentative VFD initialization changes
+
+## Notes
+
 # 26 September 2024
 
 Dana is out at <a href="https://indico.esrf.fr/event/114/">NOBUGS 2024</a> this week so Neil Fortner will host this meeting.
 
 ## Agenda 
 * 1.14.5 is available for testing. See <a href="https://forum.hdfgroup.org/t/hdf5-1-14-5-pre-release-available-for-testing/12677/1">forum post.</a>
-*
 
 ## Notes
 * 1.14.5 is available for testing. See <a href="https://forum.hdfgroup.org/t/hdf5-1-14-5-pre-release-available-for-testing/12677/1">forum post.</a>
