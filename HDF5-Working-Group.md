@@ -9,13 +9,23 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 3 October 2024
 
 ## Agenda
-* 1.14.5 release
-  * DMG issues
+* 1.14.5 release / DMG issues
 * The 1.16.0 branch has been created
 * VOL cleanup PR - https://github.com/HDFGroup/hdf5/pull/4856
 * Tentative VFD initialization changes
 
 ## Notes
+### 1.14.5 Release
+* Do we still support 32-bit operating systems
+
+### VOL cleanup PR - https://github.com/HDFGroup/hdf5/pull/4856
+* This should be ready to merge now
+
+### Tentative VFD initialization changes
+  * Discussed pro/con of init-at-once v. lazy, refactoring, other changes (qkoziol/refactor_h5fd_and_packages)
+  * New private files for internal things in "demo" VFDs that use public API calls only
+  * Definitely needs performance testing
+  * WIP - will revisit when ready for a PR
 
 # 26 September 2024
 
