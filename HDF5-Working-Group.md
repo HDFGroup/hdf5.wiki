@@ -11,6 +11,8 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 
 # 10 October 2024 - [Plugin working group](https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group)
 
+If we get time, we'll go over this PR: https://github.com/HDFGroup/hdf5/pull/4942
+
 # 3 October 2024
 
 ## Agenda
