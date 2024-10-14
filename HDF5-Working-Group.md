@@ -7,6 +7,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 17 October 2024
 
 ## Agenda
+* HDF5 1.16 --> HDF5 2.0
 * Discuss sparse data RFC
 * Go over this PR: https://github.com/HDFGroup/hdf5/pull/4942
 
