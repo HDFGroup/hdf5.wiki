@@ -4,11 +4,15 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 24 October 2024
+
+## Agenda
+* Discuss sparse data API changes (RFC link forthcoming)
+
 # 17 October 2024
 
 ## Agenda
 * HDF5 1.16 --> HDF5 2.0
-* Discuss sparse data RFC
 * Go over this PR: https://github.com/HDFGroup/hdf5/pull/4942
 
 # 10 October 2024 - [Plugin working group](https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group)
