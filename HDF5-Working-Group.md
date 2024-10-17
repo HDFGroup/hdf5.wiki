@@ -20,7 +20,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * The direct VFD may not be SWMR-compatible due to direct I/O page machinations under the hood
 * Everyone should look over the sparse RFC for next week
   * Especially think about namespacing native VOL connector API calls
-* C++ wrappers, in general, would not be thread-safe (either ours or HighFive, etc.)
+* C++ wrappers, in general, would NOT be thread-safe (either ours or HighFive, etc.)
 * Elena says that Fortran should be thread-safe
 
 ### HDF5 1.16 --> HDF5 2.0
