@@ -15,6 +15,28 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * HDF5 1.16 --> HDF5 2.0
 * Go over this PR: https://github.com/HDFGroup/hdf5/pull/4942
 
+## Notes
+### Misc
+* The direct VFD may not be SWMR-compatible due to direct I/O page machinations under the hood
+* Everyone should look over the sparse RFC for next week
+  * Especially think about namespacing native VOL connector API calls
+* C++ wrappers, in general, would not be thread-safe (either ours or HighFive, etc.)
+* Elena says that Fortran should be thread-safe
+
+### HDF5 1.16 --> HDF5 2.0
+* General agreement with the slides shown at Oct 15 CtD
+* Surprisingly little pushback on removing the Autotools
+* Should check with the BlueBrain folks about C++ header implementation support
+  * We can put HighFive in our CI
+  * Might take it over and seek funding if it turns into a community project
+* Need to clearly describe what our new versioning scheme means for the file format
+
+### Go over this PR: https://github.com/HDFGroup/hdf5/pull/4942
+* Changes a lot of heap allocations to stack allocations
+* Cleanup fixes several problems
+* Pulls H5FL out of the startup code, handy for initialization
+* Fixes a deficiency in the VOL API where context pointers was missing
+
 # 10 October 2024 - [Plugin working group](https://github.com/HDFGroup/hdf5_plugins/wiki/HDF5-Plugin-Working-Group)
 
 # 3 October 2024
