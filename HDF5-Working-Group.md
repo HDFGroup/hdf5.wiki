@@ -7,7 +7,8 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 24 October 2024
 
 ## Agenda
-* Discuss sparse data API changes (RFC link forthcoming)
+* Version numbers, branch names, etc. (https://github.com/HDFGroup/hdf5/wiki/HDF5-Version-Numbers-and-Branch-Strategy)
+* Sparse data API changes (RFC link forthcoming)
 
 # 17 October 2024
 
