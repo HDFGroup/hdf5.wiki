@@ -1,5 +1,7 @@
 These are the topics/issues we're going to focus on in the next version of HDF5. This list is ambitious, so not everything here is realistically going to make it in.
 
+NOTE: This list is being adapted from an earlier HDF5 1.16.0 to-do list. It should be finalized by early November (for a March 2025 release).
+
 # Tentative 2.0.0 changes
 * Update library defaults to provide better performance with cloud-optimized HDF5 and modern I/O hardware
 * Complex number support (requires bumping an internal version number)
