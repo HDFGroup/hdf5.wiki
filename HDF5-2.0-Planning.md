@@ -1,8 +1,6 @@
 These are the topics/issues we're going to focus on in the next version of HDF5. This list is ambitious, so not everything here is realistically going to make it in.
 
-NOTE: We are planning a tentative 1.16.0 release in late 2024 or early 2025. This would allow us to get some things out the door quickly that require a major version change, while we wait for 2.0.0 to be ready. Version 2.0.0 will probably be a very big update, with possibly non-trivial API changes and major features like concurrency. 1.16.0 would be a more "lightweight" major version, with a much easier upgrade path. 
-
-# Tentative 1.16.0 changes
+# Tentative 2.0.0 changes
 * Update library defaults to provide better performance with cloud-optimized HDF5 and modern I/O hardware
 * Complex number support (requires bumping an internal version number)
 * Build system changes
