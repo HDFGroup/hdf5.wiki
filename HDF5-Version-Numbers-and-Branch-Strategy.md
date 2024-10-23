@@ -20,7 +20,7 @@ Starting with HDF5 2.0, develop will have a version number equal to the next maj
   * Patch releases will be created by cherry picking bugfixes into this branch and creating a new release tag
   * Can be kept around for posterity
 
-As an alternative to our previous, merge-heavy strategy, we could move more towards trunk-based development. In this scheme, release branches would be created right off of develop and we'd only create the v2.x, etc. branch when a PR merged a change that required bumping the major version number.
+As an alternative to our previous, merge-heavy strategy, we could also move more towards trunk-based development. In this scheme, release branches would be created right off of develop and we'd only create the v2.x, etc. branch when a PR merged a change that required bumping the major version number.
 
 ## Tags
 Tags for released versions will be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity, but will also create new tags for all released versions of HDF5 that use the vx.y.z scheme.
