@@ -21,4 +21,4 @@ Starting with HDF5 2.0, develop will have a version number equal to the next maj
   * Can be kept around for posterity
 
 ## Tags
-Starting immediately, tags for released versions will be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity.
+Tags for released versions will be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity, but will also create new tags for all released versions of HDF5 that use the vx.y.z scheme.
