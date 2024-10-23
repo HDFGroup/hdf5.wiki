@@ -5,6 +5,20 @@ Starting with HDF5 2.0, develop will have a version number equal to the next maj
 
 # Branch/Tag Strategy
 
-The naming scheme for branches will remain unchanged. Maintenance branches will be named `hdf5_<major>_` for HDF5 2.0.0 and later and `hdf5_1_<major>_` for HDF5 1.14 and earlier.
+## Branches
 
-Starting immediately, tags will be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity.
+* develop will continue to be the main development trunk
+* v2.x, etc. will be the maintenance branch (like hdf5_1_14)
+  * Created just before a major release
+  * Kept in sync with develop
+  * Only one v#.x branch will be alive at one time
+  * No longer maintained when the next release will be a major release (so there will be a 'maintenance holiday' between now and the 2.0.0 release)
+* v2.0, v2.1 etc. will be release branches (like hdf5_1_14_5)
+  * Created shortly before a release
+  * Kept in sync with the parent maintenance branch until the release happens
+  * Tags are created from this branch when we release
+  * Patch releases will be created by cherry picking bugfixes into this branch and creating a new release tag
+  * Can be kept around for posterity
+
+## Tags
+Starting immediately, tags for released versions will be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity.
