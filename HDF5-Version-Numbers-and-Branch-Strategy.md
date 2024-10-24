@@ -16,7 +16,7 @@ Specifics:
   * Kept in sync with `develop` via cherry-picking
   * Only one maintenance branch will be alive at one time
   * No longer maintained when the next release will be a major release
-* `v2.0`, `v2`.1 etc. will be release branches (like `hdf5_1_14_5`)
+* `v2.0`, `v2.1` etc. will be release branches (like `hdf5_1_14_5`)
   * Purpose is to provide stability as we prepare the release
   * Created shortly before a release
   * Not kept in sync with parent branch - just cherry picks of anything important for the release
