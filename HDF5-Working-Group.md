@@ -4,11 +4,27 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 31 October 2024
+
+## Agenda
+* Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
+
+
 # 24 October 2024
 
 ## Agenda
 * Version numbers, branch names, etc. (https://github.com/HDFGroup/hdf5/wiki/HDF5-Version-Numbers-and-Branch-Strategy)
 * Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
+
+## Notes
+### Version numbers, branch names, etc.
+* General agreement that the 
+### Sparse data API changes
+* Quincey suggests:
+  * That we separate sparsity from the structured chunk implementation so other VOL connectors can do their own special sparse thing. Proposed an H5Pset_density() API call.
+  * H5Dget_defined() should also work for any dataset (e.g., think of missing chunks)
+  * Ditto H5Derase()
+  * Native VOL connector API calls should be namespaced (e.g., H5Dnative_foo())
 
 # 17 October 2024
 
