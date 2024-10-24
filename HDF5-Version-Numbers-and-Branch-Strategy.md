@@ -13,7 +13,7 @@ Specifics:
 * develop will continue to be the main development trunk
 * v2.x, etc. will be the maintenance branch (like hdf5_1_14)
   * Only created when breaking changes are merged to develop
-  * Kept in sync with develop
+  * Kept in sync with develop via cherry-picking
   * Only one v#.x branch will be alive at one time
   * No longer maintained when the next release will be a major release
 * v2.0, v2.1 etc. will be release branches (like hdf5_1_14_5)
