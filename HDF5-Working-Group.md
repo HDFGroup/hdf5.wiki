@@ -7,7 +7,10 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 # 31 October 2024
 
 ## Agenda
+* HDF5 2.0 goings on (recent merges, etc.)
+* HDF5 2.0 planning (wiki, parent/child issues)
 * Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
+* PR #5015
 
 
 # 24 October 2024
