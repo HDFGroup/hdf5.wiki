@@ -58,3 +58,16 @@ NOTE: This list is being adapted from an earlier HDF5 1.16.0 to-do list. It shou
 
 # Fortran wrappers
 * Make sure cross-compiling with Fortran works well
+
+https://github.com/HDFGroup/hdf5/issues/5038
+https://github.com/HDFGroup/hdf5/issues/5039
+https://github.com/HDFGroup/hdf5/issues/5040
+https://github.com/HDFGroup/hdf5/issues/5041
+https://github.com/HDFGroup/hdf5/issues/5042
+https://github.com/HDFGroup/hdf5/issues/5043
+https://github.com/HDFGroup/hdf5/issues/5044
+https://github.com/HDFGroup/hdf5/issues/5045
+https://github.com/HDFGroup/hdf5/issues/5046
+https://github.com/HDFGroup/hdf5/issues/5047
+https://github.com/HDFGroup/hdf5/issues/5048
+https://github.com/HDFGroup/hdf5/issues/5049
