@@ -34,7 +34,7 @@ The heading for each of the following topics points to the GitHub parent issue f
 
 ## [CMake](https://github.com/HDFGroup/hdf5/issues/5040)
 
-Since we're dropping Autotools support, it's imperative that CMake work well. We'll make a pass over both build systems to ensure that CMake does everything the Autotools do, simplify the build system code, revamp the install docs, and work to fix all the open GitHub issues.
+Since we're dropping Autotools support, it's imperative that CMake work well. We'll make a pass over both build systems to ensure that CMake does everything the Autotools do, simplify the build system code, revamp the install docs, and work to fix all the open GitHub issues. We're also hoping to make the CMake-built compiler wrappers (e.g., h5cc) behave more like the Autotools.
 
 ## [CI / Testing](https://github.com/HDFGroup/hdf5/issues/5045)
 
@@ -44,85 +44,36 @@ Over the past few years, we've dramatically expanded our CI and we'll continue t
 
 HDF5 is heavily used on HPC systems, so we'll continue to fix bugs as they arise.
 
-## Compression
+## [Compression](https://github.com/HDFGroup/hdf5/issues/5038)
 
 There are several bugs in the CMake code that deals with building the compression filters that we'd like to fix. We'll also be improving the [hdf5_plugins](https://github.com/HDFGroup/hdf5_plugins) repo.
 
-## Crash bugs
+## [Bugs that causes crashes or memory issues](https://github.com/HDFGroup/hdf5/issues/5043)
 
-## Library behavior bugs
+These are potential security problems, so we try to prioritize these for fixes. We are currently CVE-free and hope to have all oss-fuzz issues closed by the release date. We're also hoping to have the library be sanitizer-clean by the time we release, and then add CI checks to ensure it stays that way.
 
-## Cloud-optimized HDF5
+## [Library behavior bugs](https://github.com/HDFGroup/hdf5/issues/5044)
 
-## Floating-point
+These are also high-priority issues. We hope to have all of these fixed by the release date. The highest priority of these is the [memory backed files copy issue](https://github.com/HDFGroup/hdf5/issues/1915).
 
-## Windows
+## [Cloud-optimized HDF5](https://github.com/HDFGroup/hdf5/issues/5047)
 
-## Documentation
+Cloud-optimized HDF5 is very important to us, and we try to get these tweaks and bugfixes out as soon as we can. HDF5 2.0.0 should support s3 URLs and AWS environment variables in the read-only S3 VFD.
 
-## Misc
+## [Floating-point](https://github.com/HDFGroup/hdf5/issues/5041)
 
+We have a few problems with floating-point data that we'd like to fix in 2.0. Most importantly, Nvidia's nvhpc fails some of our long double tests, and we have long-standing problems converting IBM's POWER long doubles. It'd also be nice to get predefined datatypes set up for FP8, and both flavors of FP4, which are all important in machine learning.
 
+## [Windows](https://github.com/HDFGroup/hdf5/issues/5042)
 
+Windows has long been a second-class citizen when it comes to HDF5, and it'd be nice to make that less so in HDF5 2.0. The most important issue to fix is our spotty ability to handle Unicode file names on Windows. Getting CI set up to ensure any fixes don't break in the future will be challenging, but we're hoping to do that in this release. We're also working on better support for MinGW, especially with MSYS2. We've also had code for a VFD based on Win32 API calls donated to us years ago, and it'd be nice to modernize that code, get it to pass our full CI, and get that into the library.
 
-# Bugfixes and general quality
-* Fix all oss-fuzz and other segfault-related bugs (there are several in Jira) and harden surrounding code
-* -fsanitize=memory/address/undefined clean and added to CI
-* Fix file image bugs and review code (#1915)
+## [Documentation](https://github.com/HDFGroup/hdf5/issues/5046)
 
-# Cloud-Optimized HDF5
-* Review and possibly refactor ros3 VFD code
-* Performance testing
+HDF5 documentation has many rough edges. This release should see some improvements to the reference manual and user guide. In particular, we'd like to add a section to the UG that covers cloud-optimized HDF5 and an upgrading guide for people looking to move to a newer version of the library. As mentioned earlier, we also plan to rework our install docs.
 
-# Support for new datatypes
-* Complex numbers
-* ML types (FP8, FP4)
-* Fix outstanding long double issues (mainly POWER)
+## [Misc](https://github.com/HDFGroup/hdf5/issues/5049)
 
-# Configure issues
-* Autotools pkg-config support
-* CMake support for MinGW + MSYS2
-
-# Performance
-* Additional subfiling performance profiling and fixing
-
-# Windows as a first-class citizen
-* Win32 VFD
-* Unicode/code page file name tests
-* H5Dwrite performance issue
-* Core VFD slowdown
-
-# CI/CD/Testing
-* Determine a final version naming/numbering scheme that works well with package management systems
-* Clean up CDash, public CDash all green
-* Schedule a pre-release and code freeze
-* Fix MacOS signed binary issues
-* Develop a manual test process
-* Move VOL tool testing to main repo
-
-# Documentation
-* All “developer-level” public headers have full Doxygen (VOL, VFD, etc.)
-* Develop a list of user guide improvements that need to be made
-
-# Misc
-* Close PR #1387 (minor datatype optimization)
-* Go over plugin, etc. paths and make sure that everything is handled well and uniformly
-
-# Tools
-* H5L copy hack in h5repack
-
-# Fortran wrappers
-* Make sure cross-compiling with Fortran works well
-
-https://github.com/HDFGroup/hdf5/issues/5038
-https://github.com/HDFGroup/hdf5/issues/5039
-https://github.com/HDFGroup/hdf5/issues/5040
-https://github.com/HDFGroup/hdf5/issues/5041
-https://github.com/HDFGroup/hdf5/issues/5042
-https://github.com/HDFGroup/hdf5/issues/5043
-https://github.com/HDFGroup/hdf5/issues/5044
-https://github.com/HDFGroup/hdf5/issues/5045
-https://github.com/HDFGroup/hdf5/issues/5046
-https://github.com/HDFGroup/hdf5/issues/5047
-https://github.com/HDFGroup/hdf5/issues/5048
-https://github.com/HDFGroup/hdf5/issues/5049
+There are several issues that don't seem to fit into the above categories:
+* We'll look into moving to Fortran 2008 as that might help us cross-compile when also building the Fortran wrappers
+* For Java, we'll add wrapper functions for the direct chunk I/O functions, we'll also try to get the Java code into Maven
