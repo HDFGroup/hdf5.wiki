@@ -4,6 +4,15 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 7 November 2024
+
+## Agenda
+Basically the same as last time, though the 2.0 discussion should be briefer...
+* HDF5 2.0 goings on (recent merges, etc.)
+* HDF5 2.0 planning (wiki, parent/child issues)
+* Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
+* PR #5015
+
 # 31 October 2024
 
 ## Agenda
