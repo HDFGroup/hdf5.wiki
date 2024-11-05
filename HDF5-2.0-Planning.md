@@ -34,7 +34,7 @@ The heading for each of the following topics points to the GitHub parent issue f
 
 ## [CMake](https://github.com/HDFGroup/hdf5/issues/5040)
 
-Since we're dropping Autotools support, it's imperative that CMake work well. We'll make a pass over both build systems to ensure that CMake does everything the Autotools do, simplify the build system code, revamp the install docs, and work to fix all the open GitHub issues. We're also hoping to make the CMake-built compiler wrappers (e.g., h5cc) behave more like the Autotools.
+Since we're dropping Autotools support, it's imperative that CMake works well. We'll make a pass over both build systems to ensure that CMake does everything the Autotools do, simplify the build system code, revamp the install docs, and work to fix all the open GitHub issues. We're also hoping to make the CMake-built compiler wrappers (e.g., h5cc) behave more like the Autotools.
 
 ## [CI / Testing](https://github.com/HDFGroup/hdf5/issues/5045)
 
