@@ -4,14 +4,29 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 21 November 2024
+
+# 14 November 2024
+* Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
+
 # 7 November 2024
 
 ## Agenda
-Basically the same as last time, though the 2.0 discussion should be briefer...
 * HDF5 2.0 goings on (recent merges, etc.)
 * HDF5 2.0 planning (wiki, parent/child issues)
-* Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
 * PR #5015
+
+### HDF5 2.0
+* Send any feedback about 2.0 decisions ASAP
+* We turned on a few branch protection rules:
+  * Dismiss stale pull request approvals when new commits are pushed
+  * Require branches to be up to date before merging
+* We'll turn this branch protection rule on soon:
+  * Require signed commits
+### PR #5015
+* Adds support for future concurrency
+* Everyone should review this so we can merge it before the next meeting
+* Note: CMake has trouble with C11 threads (see #5034)
 
 # 31 October 2024
 
@@ -20,7 +35,6 @@ Basically the same as last time, though the 2.0 discussion should be briefer...
 * HDF5 2.0 planning (wiki, parent/child issues)
 * Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
 * PR #5015
-
 
 # 24 October 2024
 
