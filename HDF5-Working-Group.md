@@ -14,7 +14,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 ## Agenda
 * HDF5 2.0 goings on (recent merges, etc.)
 * HDF5 2.0 planning (wiki, parent/child issues)
-* PR #5015
+* PR #5015 (concurrency feature)
 
 ### HDF5 2.0
 * Send any feedback about 2.0 decisions ASAP
