@@ -8,6 +8,11 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 
 # 14 November 2024
 * Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
+* Discuss metadata performance issues:
+    * Metadata cache config defaults
+    * Maximum metadata cache size
+    * Maximum "est_num_entries" size
+    * Cache image disallowed in read only mode
 
 # 7 November 2024
 
