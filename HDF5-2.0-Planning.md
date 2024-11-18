@@ -2,10 +2,6 @@ These are the topics/issues we're going to focus on in the next version of HDF5.
 
 NOTE: This list is ambitious, so not everything here is realistically going to make it in.
 
-# THIS IS A DRAFT
-
-We should be done with our planning by early November (for a March 2025 release).
-
 # Major 2.0.0 changes
 
 The biggest changes/features we'll be making to the library in HDF5 2.0 are:
