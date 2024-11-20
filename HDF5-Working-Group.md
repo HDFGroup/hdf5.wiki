@@ -6,7 +6,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 
 # 21 November 2024
 
-** This session is cancelled due to staff and community members attending SC24.
+**This session is cancelled due to staff and community members attending SC24.**
 
 # 14 November 2024
 * Sparse data API changes (RFC link: https://github.com/LifeboatLLC/SparseHDF5/blob/main/design_docs/RFC-HDF5-Model-API-Sparse-2024-10-23.docx)
