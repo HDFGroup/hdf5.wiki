@@ -18,9 +18,6 @@ We've been wanting to expand the type system for a long time. We added IEEE floa
 ## [Drop support for the Autotools](https://github.com/HDFGroup/hdf5/issues/5039)
 Maintaining two build systems is unnecessary overhead. Keeping the two systems in sync and reinventing the wheel when we have to perform more complicated testing takes non-trivial engineering resources. Starting in the 2.0.0 release, all Autotools files will be removed and we will no longer support it.
 
-## Remove the C++ wrappers
-These have been (mostly) unmaintained for some time and we have neither the plans nor the resources to bring them up to speed with modern C++.
-
 ## Remove the HDF5 <--> GIF tools
 These tools have unfixed CVE issues, are not actively maintained, and are an odd fit for the library.
 
