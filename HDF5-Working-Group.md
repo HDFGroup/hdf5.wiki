@@ -4,7 +4,26 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
-# 5 December 2024 
+# 5 December 2024
+
+## Agenda
+* HDF5 2.0 goings on
+  * Autotools delete pending
+  * The C++ wrappers will survive for another day (useful for RAII)
+* zlib default behavior?
+  * On or off?
+  * Fail or not?
+* Do we need H5Eprint3()? GH #4698 (https://github.com/HDFGroup/hdf5/issues/4698)
+
+## Notes
+### HDF5 2.0 goings on
+### zlib default behavior
+* Current behavior:
+  * Default ON
+  * Not a configure failure if not found
+  * If you rely on the default ON, and the zlib isn't found, you will create an HDF5 library with no compression
+* If we make the default OFF, people who rely on the defaults will create HDF5 libraries with no compression
+### H5Eprint3()
 
 # 28 November 2024 
 
