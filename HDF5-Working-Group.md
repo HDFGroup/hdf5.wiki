@@ -14,6 +14,11 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
   * On or off?
   * Fail or not?
 * Do we need H5Eprint3()? GH #4698 (https://github.com/HDFGroup/hdf5/issues/4698)
+* Discuss metadata performance issues:
+    * Metadata cache config defaults
+    * Maximum metadata cache size
+    * Maximum "est_num_entries" size
+    * Cache image disallowed in read only mode
 
 ## Notes
 ### HDF5 2.0 goings on
@@ -23,7 +28,27 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
   * Not a configure failure if not found
   * If you rely on the default ON, and the zlib isn't found, you will create an HDF5 library with no compression
 * If we make the default OFF, people who rely on the defaults will create HDF5 libraries with no compression
+* Decisions:
+  * CMake will fail if a selected option cannot be built
+  * We'll leave zlib ON and try to do the best we can on platforms like Windows
 ### H5Eprint3()
+* Nobody complained, we'll version
+### Let's decide on the _debug suffix (Scot)
+* 100%
+* Could be different in Windows/POSIX
+### Let's see what we can do about filters having to link to the HDF5 library
+* Still issues with Windows Debug/Release
+### Need to bump the default file format version in 2.0
+### Discuss metadata performance issues:
+* Problem with max number of external links in EFC (16-bit limit?)
+  * Library complains when more than 64k, Werner has 140k
+  * HDF5 should not arbitrarily have limits, even if high values will typically make a file system sad
+  * Should change the library MD cache size limits
+  * Definitely should try paged aggregation and page buffering
+  * Are there crashes when you set the default cache size to the max?
+    * John said there may be issues with going more than 32 MiB (max is 64 MiB?)
+  * Should bump MD cache sizes (memory size, element counts)
+    * John suggests that we may want to make the cache more aggressive about adapting to larger size working sets
 
 # 28 November 2024 
 
