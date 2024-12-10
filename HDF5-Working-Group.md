@@ -4,6 +4,14 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 12 December 2024
+
+## Agenda
+* Hosted by Neil Fortner, Dana is at [AGU24](https://www.agu.org/annual-meeting) this week.
+* Please feel free to add your agenda items here!
+
+## Notes 
+
 # 5 December 2024
 
 ## Agenda
