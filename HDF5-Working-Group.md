@@ -4,6 +4,14 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 19 December 2024
+
+## Agenda
+* No meeting 26 December
+
+## Notes
+*
+
 # 12 December 2024
 
 ## Agenda
@@ -12,6 +20,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 * Multithreaded collective I/O operations (Quincey)
 
 ## Notes 
+*
 
 # 5 December 2024
 
