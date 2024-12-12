@@ -9,6 +9,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 ## Agenda
 * Hosted by Neil Fortner, Dana is at [AGU24](https://www.agu.org/annual-meeting) this week.
 * Please feel free to add your agenda items here!
+* Multithreaded collective I/O operations (Quincey)
 
 ## Notes 
 
