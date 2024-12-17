@@ -8,6 +8,7 @@ The agenda and any cancellations will be posted below and on the [forum](https:/
 
 ## Agenda
 * No meeting 26 December
+* Threadsafe object locking
 
 ## Notes
 *
