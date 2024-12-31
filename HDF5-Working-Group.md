@@ -4,13 +4,16 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
-# 2 January 2025
+# 9 January 2025
 
 ## Agenda
 * Review threadsafe H5FL package changes and testing (Quincey)
 
 ## Notes
 *
+
+# 2 January 2025 - No Meeting
+# 26 December 2024 - No Meeting
 
 # 19 December 2024
 
