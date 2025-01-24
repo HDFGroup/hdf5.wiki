@@ -9,7 +9,7 @@ The biggest changes/features we'll be making to the library in HDF5 2.0 are:
 ## Move to semantic versioning (https://semver.org/)
 People have been asking for this for a long time and we get many complaints about our existing scheme. All future HDF5 versions will be `major.minor.patch`.
 
-## Update library defaults to provide better performance with cloud-optimized HDF5 and modern I/O hardware
+## [Update library defaults to provide better performance with cloud-optimized HDF5 and modern I/O hardware](https://github.com/HDFGroup/hdf5/issues/5272)
 We'll have more information about this in the winter, but we would like to revisit all the library defaults (cache sizes, etc.), do a few rounds of performance testing, and see if they still make sense in 2025.
 
 ## Complex number support
