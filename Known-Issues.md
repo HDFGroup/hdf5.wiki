@@ -164,18 +164,11 @@ The following tests FAILED:
 	106 - H5SHELL-test_swmr (Timeout)
 ```
 
-# NVHPC 24.x
+# NVHPC 25.x
 
 ## CMake
-`dt_arith` (debug & release) and `dtransform` (release) tests fail on 24.3 and 24.7.
 
-## Autotools
-
-make check fails for 1.14.4-3:
-
-`Testing hard signed char -> long double conversions                   Command terminated by signal 11`
-
-This is fixed in develop.
+`dt_arith` (debug & release) test fails.
 
 # Flang and LFortran
 
