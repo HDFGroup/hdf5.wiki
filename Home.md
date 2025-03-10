@@ -1,4 +1,9 @@
-Welcome to the HDF5 wiki!
+# Welcome to the HDF5 wiki!
+
+## General Resources
+ 
+* Meeting Notes 
+
 
 The wiki is where we will document HDF5 development practices and the decisions made at the Thursday HDF5 Working Group meetings.
 
