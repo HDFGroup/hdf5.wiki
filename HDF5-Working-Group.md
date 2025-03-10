@@ -1,10 +1,13 @@
-## This meeting series has been temporarily cancelled. Please watch the [forum](https://forum.hdfgroup.org/) for details on the new schedule. 
+## This meeting series will begin again on 3/20/2025. Please watch the [forum](https://forum.hdfgroup.org/) for details on the new schedule. 
 
-The HDF5 Working Group meets weekly, on Thursdays at 10 am Central time. This meeting is for HDF5 library developers and anyone is welcome to attend. The purpose of this meeting is to discuss HDF5 library development. It is NOT intended for providing technical support.
+The HDF5 Working Group meets weekly on Thursdays at 10 a.m. Central time.
+> [!IMPORTANT]  
+> This meeting aims to discuss HDF5 library development and roadmaps.
+> It is NOT intended to provide technical support.
 
 Zoom link: https://us06web.zoom.us/j/89601195963
 
-The agenda and any cancellations will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
+The agenda will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be canceled.
 
 # 9 January 2025 - CANCELLED
 
