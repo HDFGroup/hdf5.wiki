@@ -9,7 +9,7 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. The meeting may be canceled if there are no pressing issues by Monday.
 
-h3. Notes
+## Meeting Notes
 
 *  [[2025]]
 *  [[2024]]
