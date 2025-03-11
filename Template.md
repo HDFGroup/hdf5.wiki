@@ -25,4 +25,4 @@
 
 ***
 
-[[Meeting notes]]
+[[HDF5 Working Group]]
