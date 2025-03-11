@@ -5,8 +5,7 @@
 [Markdown Syntax](https://guides.github.com/features/mastering-markdown/)
 
 <pre>
-· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·
-
+· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·
 </pre>
 
 ## 2025-mm-dd
