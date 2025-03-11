@@ -34,7 +34,7 @@ We will:
 * Create a discussion issue on GitHub
 * Mention the issue and post in the HDF Group newsletter while the sticky post is up
 * Bring the issue up in the HDF5 Working Group meeting at least once
-* Bring the issue up at at least one Call the Doctor session
+* Bring the issue up in at least one Call the Doctor session
 
 
 
