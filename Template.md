@@ -5,6 +5,8 @@
 [Markdown Syntax](https://guides.github.com/features/mastering-markdown/)
 
 <pre>
+<font color="red">This text is red!</font>
+
 <><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
 </pre>
 
