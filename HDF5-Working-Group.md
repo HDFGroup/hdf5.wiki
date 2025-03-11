@@ -3,7 +3,7 @@
 The HDF5 Working Group meets weekly on Thursdays at 10 a.m. Central time.
 > [!IMPORTANT]  
 > This meeting aims to discuss HDF5 library development and roadmaps.
-> It is NOT intended to provide technical support or in-person PR review.
+> It is NOT intended to provide technical support or in-person PR reviews.
 
 Zoom link: https://us06web.zoom.us/j/89601195963
 
