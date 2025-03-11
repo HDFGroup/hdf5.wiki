@@ -4,7 +4,6 @@
     - [[HDF5 2.0 Planning]]
     - [[HDF5 Version Numbers and Branch Strategy]]
     - [[HDF5 Working Group]]
-      - [[Meeting notes|Meeting notes]]
         - [[2025]]
         - [[2024]]
     - [[Known Issues]]
