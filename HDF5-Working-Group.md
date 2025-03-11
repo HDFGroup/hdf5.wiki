@@ -13,3 +13,5 @@ The agenda will be posted below and on the [forum](https://forum.hdfgroup.org/),
 
 *  [[2025]]
 *  [[2024]]
+
+Note template: [[Template]]
