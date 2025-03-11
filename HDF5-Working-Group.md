@@ -15,10 +15,6 @@ The agenda will be posted below and on the [forum](https://forum.hdfgroup.org/),
 * <strike>Review threadsafe H5FL package changes and testing (Quincey)</strike>
 
 ## Notes
-*
-
-# 2 January 2025 - No Meeting
-# 26 December 2024 - No Meeting
 
 # 19 December 2024
 
