@@ -5,10 +5,10 @@
 [Markdown Syntax](https://guides.github.com/features/mastering-markdown/)
 
 <pre>
-<font color="red">This text is red!</font>
-<p style="color:blue">Make this text blue.</p>
+  .--.      .-'.      .--.      .--.      .--.      .--.      .`-.      .--.
+:::::.\::::::::.\::::::::.\::::::::.\::::::::.\::::::::.\::::::::.\::::::::.\
+'      `--'      `.-'      `--'      `--'      `--'      `-.'      `--'      `
 
-<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
 </pre>
 
 ## 2025-mm-dd
