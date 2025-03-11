@@ -1,5 +1,5 @@
 - [[Home]]
-    - [[Meeting notes|Meeting_notes]]
+    - [[Meeting notes|Meeting notes]]
       - [[2025]]
       - [[2024]]
       - [[2023]]
