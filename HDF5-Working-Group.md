@@ -1,6 +1,6 @@
 ## This meeting series will begin again on 3/20/2025. Please watch the [forum](https://forum.hdfgroup.org/) for details on the new schedule. 
 
-The HDF5 Working Group meets weekly on Thursdays at 10 a.m. Central time.
+The HDF5 Working Group meets weekly on Thursdays at 10 a.m. Central Time.
 > [!IMPORTANT]  
 > This meeting aims to discuss HDF5 library development and roadmaps.
 > It is NOT intended to provide technical support or in-person PR reviews.
