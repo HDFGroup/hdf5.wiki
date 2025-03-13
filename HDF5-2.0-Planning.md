@@ -31,7 +31,7 @@ Since we're dropping Autotools support, it's imperative that CMake works well. W
 
 ## [CI / Testing](https://github.com/HDFGroup/hdf5/issues/5045)
 
-Over the past few years, we've dramatically expanded our CI and we'll continue to do that for HDF5 2.0.0. We now report to [my.dash](https://my.cdash.org/index.php?project=HDF5) and you can see the output of our GitHub CI under the GHDaily heading, as well as test results from many HPC systems. Improvements over the next few months will include testing our develop branch with the development trunk of both OpenMPI and MPICH, testing HDF5 with the [HighFive C++ wrapper](https://bluebrain.github.io/HighFive/), and adding missing configurations.
+Over the past few years, we've dramatically expanded our CI and we'll continue to do that for HDF5 2.0.0. We now report to [my.cdash.org](https://my.cdash.org/index.php?project=HDF5) and you can see the output of our GitHub CI under the GHDaily heading, as well as test results from many HPC systems. Improvements over the next few months will include testing our develop branch with the development trunk of both OpenMPI and MPICH, testing HDF5 with the [HighFive C++ wrapper](https://bluebrain.github.io/HighFive/), and adding missing configurations.
 
 ## [Parallel HDF5](https://github.com/HDFGroup/hdf5/issues/5048)
 
