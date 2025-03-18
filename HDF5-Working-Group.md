@@ -7,7 +7,7 @@ The HDF5 Working Group meets every other week on Thursdays at 10 a.m. Central Ti
 
 Zoom link: https://us06web.zoom.us/j/89601195963
 
-The agenda will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. The meeting may be canceled if there are no pressing issues by Monday. We will use a mailing list to advise of cancellations, which we will try to do as soon as possible. You can can join the mailing list by sending email to [hdf-request@freelists.org](mailto:hdf-request@freelists.org) with ‘subscribe’ in the Subject field OR by visiting https://www.freelists.org/list/hdf
+The agenda will be posted below and on the [forum](https://forum.hdfgroup.org/), usually on Monday. The meeting may be canceled if there are no pressing issues by Monday. We will use a mailing list to advise of cancellations, which we will try to do as soon as possible. You can join the mailing list by sending email to [hdf-request@freelists.org](mailto:hdf-request@freelists.org) with ‘subscribe’ in the Subject field OR by visiting https://www.freelists.org/list/hdf
 
 ## Meetings
 
