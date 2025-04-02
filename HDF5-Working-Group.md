@@ -1,8 +1,3 @@
-# HDF Working Group Meeting Details
-
-The HDF5 Working Group meets on Thursdays at 10 a.m. Central Time every other week.
-Zoom link: https://us06web.zoom.us/j/89601195963
-
 # Meeting Etiquette
 
 To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 Working Group meetings. These bi-weekly online sessions facilitate discussion, decision-making, and relationship-building. Let’s make them count!
