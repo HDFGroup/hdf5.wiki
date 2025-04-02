@@ -8,7 +8,7 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 Working Group meetings. These bi-weekly online sessions facilitate discussion, decision-making, and relationship-building. Let’s make them count!
 
 > [!IMPORTANT]  
-> This meeting does NOT provide technical support or in-person PR reviews.
+> This meeting **does NOT** provide technical support, in-person PR reviews or granular reviews of PR details.
 
 ## ✍️ Before the Meeting
 
