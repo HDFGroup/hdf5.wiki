@@ -52,7 +52,7 @@ To support effective collaboration, inclusive participation, and progress toward
 7. Notes and Action Items
 
     - Draft notes and action items are finalized and shared within 24 hours.
-    - All action items should have an owner and a due date.
+    - All action items should have an owner and a resolution time frame.
 
 8. Follow Through
 
