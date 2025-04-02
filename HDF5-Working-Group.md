@@ -16,7 +16,7 @@ To support effective collaboration, inclusive participation, and progress toward
 
     The meeting agenda and any materials (slides, documents, draft proposals, etc.) **must be shared at least 48 hours in advance.** The agenda topics should include links to all relevant items.
 
-    The meeting may be canceled if there are no pressing issues 48 hours before the meeting. We will use a mailing list to advise of cancellations, which we will try to do as soon as possible. You can join the mailing list by sending an email to [hdf-request@freelists.org](mailto:hdf-request@freelists.org) with ‘subscribe’ in the Subject field OR by visiting https://www.freelists.org/list/hdf. You can also download the calendar invite [here](https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics).
+    **The meeting may be canceled if there are no pressing issues 48 hours before the meeting**. We will use a mailing list to advise of cancellations, which we will try to do as soon as possible. You can join the mailing list by sending an email to [hdf-request@freelists.org](mailto:hdf-request@freelists.org) with ‘subscribe’ in the Subject field OR by visiting https://www.freelists.org/list/hdf. You can also download the calendar invite [here](https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics).
 
 2. Preparation
 
