@@ -26,6 +26,4 @@
 ### *__Action Items__*
 - [] 
 
-***
-
 [[HDF5 Working Group]]
