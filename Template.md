@@ -3,7 +3,7 @@
 # 2025-mm-dd
 
 - **Facilitator/time-keeper:** Name
-- **Note-taker/recorder:** AI
+- **Note-taker/Editor:** AI/
 
 ## *__Old Action Items__*
 
