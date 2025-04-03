@@ -10,8 +10,8 @@
 
 ## 2025-mm-dd
 
-- **Facilitator/time-keeper:** Neil Fortner
-- **Note-taker/recorder:** Scot Breitenfeld/AI
+- **Facilitator/time-keeper:** Name
+- **Note-taker/recorder:** AI
 
 ### *__Old action items__*
 
@@ -25,10 +25,6 @@
 
 ### *__Action Items__*
 - [] 
-
-<pre>
-• —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– •
-</pre>
 
 ***
 
