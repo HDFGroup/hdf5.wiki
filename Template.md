@@ -1,19 +1,11 @@
 # 2025  Editing Template
 
-[Template here](https://github.com/HDFGroup/hdf5/wiki/Template)
-
-[Markdown Syntax](https://guides.github.com/features/mastering-markdown/)
-
-<pre>
-• —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– •
-</pre>
-
 ## 2025-mm-dd
 
 - **Facilitator/time-keeper:** Name
 - **Note-taker/recorder:** AI
 
-### *__Old action items__*
+### *__Old Action Items__*
 
 (Presumably, none.)
 
@@ -26,4 +18,6 @@
 ### *__Action Items__*
 - [] 
 
-[[HDF5 Working Group]]
+<pre>
+• —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– • ·· • —– ٠ ✤ ٠ —–· · • —– ٠ ✤ ٠ —– •
+</pre>
