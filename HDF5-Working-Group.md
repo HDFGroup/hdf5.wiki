@@ -1,5 +1,8 @@
 💻 Zoom link: https://us06web.zoom.us/j/89601195963
 
+> [!NOTE]
+> Please note that by joining and participating in these Working Group meetings, you acknowledge that your name will be visible to other attendees in the Zoom session, and this participation will be considered a public record. Furthermore, your verbal or written contributions may be included in the publicly accessible meeting notes and summary.
+
 # Meeting Etiquette
 
 To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 Working Group meetings. These bi-weekly online sessions facilitate discussion, decision-making, and relationship-building. Let's ensure our meetings are productive and valuable!
