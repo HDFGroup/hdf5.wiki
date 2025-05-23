@@ -6,6 +6,4 @@
     - [[HDF5 Working Group]]
         - [[2025]]
         - [[2024]]
-    - [[Known Issues]]
-    - [[Platforms Tested]]
     - [[Wish List]]
