@@ -1,12 +1,10 @@
 These are the key topics and issues we plan to focus on for the next version of HDF5. For full transparency, we’re making an effort to track all publicly visible features (i.e., not internal refactoring) in GitHub, so that the community can follow the progress of the release.
 
-NOTE: The issues targeted for HDF5 2.0 are tracked under the 2.0 milestone, which defines both the timeline and scope of the release.
+The issues targeted for HDF5 2.0 are tracked under the 2.0 milestone, which defines both the timeline and scope of the release.
 
 Issues are organized by software components and grouped under high-level parent issues, each representing a broader area of work. These parent issues contain child issues that break down the specific tasks involved, though not all child issues are targeted for inclusion in the 2.0 release. 
 
-We’re using release gating to manage scope:
-Essential dependencies are tracked vis the release-blocker gate, and our goal is to resolve nearly all of them before the release. 
-Nice-to-have issues are tracked via the release-future gate and may be moved to release-deferred if de-scoping becomes necessary.
+NOTE: We’re using release gating to manage scope. Essential dependencies are tracked via the release-blocker gate, and our goal is to resolve nearly all of them before the release. Nice-to-have issues are tracked via the release-future gate and may be moved to release-deferred if de-scoping becomes necessary.
 
 # Major 2.0.0 changes
 
@@ -15,16 +13,17 @@ The biggest changes/features we'll be making to the library in HDF5 2.0 are:
 ## Move to semantic versioning (https://semver.org/)
 People have been asking for this for a long time and we get many complaints about our existing scheme. All future HDF5 versions will be `major.minor.patch`.
 
-## [Update library defaults to provide better performance with cloud-optimized HDF5 and modern I/O hardware](https://github.com/HDFGroup/hdf5/issues/5272)
-We'll have more information about this in the winter, but we would like to revisit all the library defaults (cache sizes, etc.), do a few rounds of performance testing, and see if they still make sense in 2025.
+## [Cloud-optimized HDF5](https://github.com/HDFGroup/hdf5/issues/5047)
+Cloud-optimized HDF5 is very important to us, and we try to get these tweaks and bugfixes out as soon as we can. HDF5 2.0.0 should support s3 URLs and AWS environment variables in the read-only S3 VFD. We are targeting addressing [these specific issues](https://github.com/orgs/HDFGroup/projects/39/views/20?sliceBy%5Bvalue%5D=HDFGroup%2Fhdf5%235047) for the 2.0 release.
 
-## [Complex number support](https://github.com/orgs/HDFGroup/projects/39/views/20?sliceBy%5Bvalue%5D=HDFGroup%2Fhdf5%235041)
-We've been wanting to expand the type system for a long time. We added IEEE float16 support in the last release and now we'd like to add complex numbers.
+## [Update library defaults](https://github.com/HDFGroup/hdf5/issues/5272)
+We plan to revisit library defaults (e.g., cache sizes) to improve performance with cloud-optimized HDF5 and modern I/O hardware. For the 2.0 release, this includes adjusting the default lower bound for file format version in 2025.
+
+## [Floating Point and Complex number support](https://github.com/HDFGroup/hdf5/issues/5041) 
+We aim to address several floating-point data issues in the 2.0 release. Most critically, Nvidia’s NVHPC fails some of our long double tests, and we’ve had persistent problems with IBM POWER long double conversions. We’re also looking to expand predefined datatypes to include FP8 and both FP4 variants, which are increasingly important in machine learning. Building on our recent addition of IEEE float16, we also plan to introduce support for complex numbers. [These specific issues](https://github.com/orgs/HDFGroup/projects/39/views/20?sliceBy%5Bvalue%5D=HDFGroup%2Fhdf5%235041) have been tagged for the 2.0 release. 
 
 ## [Drop support for the Autotools](https://github.com/HDFGroup/hdf5/issues/5039)
 Maintaining two build systems is unnecessary overhead. Keeping the two systems in sync and reinventing the wheel when we have to perform more complicated testing takes non-trivial engineering resources. Starting in the 2.0.0 release, all Autotools files will be removed and we will no longer support it.
-
-# Other 2.0.0 changes
 
 ## [CMake](https://github.com/HDFGroup/hdf5/issues/5040)
 
@@ -36,9 +35,9 @@ Over the past few years, we've dramatically expanded our CI and we'll continue t
 
 ## [Parallel HDF5](https://github.com/HDFGroup/hdf5/issues/5048)
 
-HDF5 is widely used on HPC systems, so we will continue to address bugs as they arise. [These parallel HDF5 issues] (https://github.com/orgs/HDFGroup/projects/39/views/8?sliceBy%5Bvalue%5D=Component+-+Parallel) are specifically targeted for the 2.0 release and tagged accordingly.
+HDF5 is widely used on HPC systems, so we will continue to address bugs as they arise. [These parallel HDF5 issues](https://github.com/orgs/HDFGroup/projects/39/views/8?sliceBy%5Bvalue%5D=Component+-+Parallel) are specifically targeted for the 2.0 release and tagged accordingly.
 
-## [Compression](https://github.com/HDFGroup/hdf5/issues/5038)
+## [Compression/Plugin Issues](https://github.com/HDFGroup/hdf5/issues/5038)
 
 There are several bugs in the CMake code that deals with building the compression filters that we'd like to fix. We'll also be improving the [hdf5_plugins](https://github.com/HDFGroup/hdf5_plugins) repo.
 
@@ -49,14 +48,6 @@ These are potential security problems, so we try to prioritize these for fixes. 
 ## [Library behavior bugs](https://github.com/HDFGroup/hdf5/issues/5044)
 
 These are also high-priority issues. We hope to have all of these addressed by the release date. The highest priority of these is the [memory backed files copy issue](https://github.com/HDFGroup/hdf5/issues/1915). In addition, [these specific issues](https://github.com/orgs/HDFGroup/projects/39/views/20?sliceBy%5Bvalue%5D=HDFGroup%2Fhdf5%235044) are targeted for the 2.0 release and tagged accordingly.
-
-## [Cloud-optimized HDF5](https://github.com/HDFGroup/hdf5/issues/5047)
-
-Cloud-optimized HDF5 is very important to us, and we try to get these tweaks and bugfixes out as soon as we can. HDF5 2.0.0 should support s3 URLs and AWS environment variables in the read-only S3 VFD. We are targeting addressing [these specific issues](https://github.com/orgs/HDFGroup/projects/39/views/20?sliceBy%5Bvalue%5D=HDFGroup%2Fhdf5%235047) for the 2.0 release.
-
-## [Floating-point](https://github.com/HDFGroup/hdf5/issues/5041)
-
-We have a few problems with floating-point data that we'd like to fix in 2.0. Most importantly, Nvidia's nvhpc fails some of our long double tests, and we have long-standing problems converting IBM's POWER long doubles. It'd also be nice to get predefined datatypes set up for FP8, and both flavors of FP4, which are all important in machine learning. [These specific issues](https://github.com/orgs/HDFGroup/projects/39/views/20?sliceBy%5Bvalue%5D=HDFGroup%2Fhdf5%235041) are targeted for the 2.0 release and tagged accordingly.
 
 ## [Windows](https://github.com/HDFGroup/hdf5/issues/5042)
 
