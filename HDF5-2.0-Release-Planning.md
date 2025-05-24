@@ -5,8 +5,8 @@ NOTE: The issues targeted for HDF5 2.0 are tracked under the 2.0 milestone, whic
 Issues are organized by software components and grouped under high-level parent issues, each representing a broader area of work. These parent issues contain child issues that break down the specific tasks involved, though not all child issues are targeted for inclusion in the 2.0 release. 
 
 We’re using release gating to manage scope:
-# Essential dependencies are tracked vis the release-blocker gate, and our goal is to resolve nearly all of them before the release. 
-# Nice-to-have issues are tracked via the release-future gate and may be moved to release-deferred if de-scoping becomes necessary.
+Essential dependencies are tracked vis the release-blocker gate, and our goal is to resolve nearly all of them before the release. 
+Nice-to-have issues are tracked via the release-future gate and may be moved to release-deferred if de-scoping becomes necessary.
 
 # Major 2.0.0 changes
 
