@@ -1,8 +1,12 @@
-These are the topics/issues we're going to focus on in the next version of HDF5. For full transparency, we're going to try to track publicly-visible features (i.e., not refactoring) in GitHub so that everyone can see how the release is progressing. 
+These are the key topics and issues we plan to focus on for the next version of HDF5. For full transparency, we’re making an effort to track all publicly visible features (i.e., not internal refactoring) in GitHub, so that the community can follow the progress of the release.
 
-The issues we plan to address for HDF5 2.0 are captured under the 2.0 milestone. These are further organized by components and also grouped under high-level parent issues (we're in the beta for this GitHub feature). Each parent issue has specific child issues that detail the work involved. 
+NOTE: The issues targeted for HDF5 2.0 are tracked under the 2.0 milestone, which defines both the timeline and scope of the release.
 
-NOTE: The 2.0 milestone defines both the timeline and scope of the release. We’re using release gating to manage scope by tracking essential dependencies through the release-blocker gate. Our goal is to resolve nearly all of these before the release. Nice-to-have issues are managed using the release-future gate and may be moved to release-deferred if de-scoping becomes necessary.
+Issues are organized by software components and grouped under high-level parent issues, each representing a broader area of work. These parent issues contain child issues that break down the specific tasks involved, though not all child issues are targeted for inclusion in the 2.0 release. 
+
+We’re using release gating to manage scope:
+# Essential dependencies are tracked vis the release-blocker gate, and our goal is to resolve nearly all of them before the release. 
+# Nice-to-have issues are tracked via the release-future gate and may be moved to release-deferred if de-scoping becomes necessary.
 
 # Major 2.0.0 changes
 
