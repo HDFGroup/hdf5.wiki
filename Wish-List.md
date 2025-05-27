@@ -37,6 +37,9 @@ Here's a bunch of things, in no particular order, that we'd like to see in the H
 * oss-fuzz
 * Coverity
 
+### Add public interface to H5Z_pipeline() and related routines
+ * Would allow VOL connectors (and other software) to use the HDF5 data filter/compression facility
+
 ### Refactor Key Modules
 
 ### More CI/CD
