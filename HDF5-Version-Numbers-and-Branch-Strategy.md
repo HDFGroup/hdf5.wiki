@@ -1,5 +1,5 @@
 # Versioning
-The versioning policy follows the `MAJOR.MINOR.PATCH` Semantic Versioning Specification [[1]](https://semver.org/). The most important rule is that we increment the `MAJOR` version for any API-breaking change or for any modification to the HDF5 file format itself.
+The versioning policy follows the `MAJOR.MINOR.PATCH` Semantic Versioning Specification [[1]](https://semver.org/). The most important rule regarding HDF5 is to increment the `MAJOR` version for any API-breaking change or for any modification to the HDF5 file format itself.
 
 ## Defining Backward Compatibility
 
