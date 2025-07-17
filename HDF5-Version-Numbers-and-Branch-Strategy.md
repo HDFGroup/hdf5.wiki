@@ -47,9 +47,9 @@ The `PATCH` version is increased only for backward-compatible bug fixes. A `PATC
 
 Under SemVer 2.0.0, we may use pre-release tags and build metadata.
 
-    Pre-release versions (e.g., 2.0.0-alpha.1, 2.0.0-beta) indicate that a version is unstable and may not satisfy the intended compatibility requirements of its associated regular version.
+* Pre-release versions (e.g., 2.0.0-alpha.1, 2.0.0-beta) indicate that a version is unstable and may not satisfy the intended compatibility requirements of its associated regular version.
 
-    Build metadata (e.g., 2.0.0+20240717) may be appended with a plus sign. This metadata is ignored when determining version precedence.
+* Build metadata (e.g., 2.0.0+20240717) may be appended with a plus sign. This metadata is ignored when determining version precedence.
 
 # Branch/Tag Strategy
 
