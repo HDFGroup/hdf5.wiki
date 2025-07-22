@@ -22,7 +22,7 @@ The HDF5 version number consists of three parts: `MAJOR.MINOR.PATCH`
 The `MAJOR` version increases whenever there is a change that breaks backward compatibility. This includes:
 
 * **File Format Changes**: Any modification to the HDF5 file format specification. This creates a fundamental data-level incompatibility.
-* **API/ABI Incompatibility**: Any change that breaks either API or ABI backward compatibility. This includes altering function signatures, removing public functions, or changing the layout of public data structures.
+* **API/ABI Incompatibility**: Any change that breaks either API or ABI backward compatibility. This includes altering function signatures, removing public functions, or changing the layout of public data structures. This includes new versions of public functions, since newly versioning a function changes the ABI. For consistency, this also includes new versions of previously versioned functions, even though this does not change the existing interfaces in the API or ABI.
 
 When the `MAJOR` version increases, the `MINOR` and `PATCH` versions **MUST** be reset to `0`.
 
