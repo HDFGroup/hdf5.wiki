@@ -39,7 +39,7 @@ When the `MINOR` version is increased, the `PATCH` version MUST be reset to `0`.
 
 ### 🐛 `PATCH` Version
 
-The `PATCH` version is increased only for backward-compatible bug fixes. A `PATCH` release MUST preserve both API and ABI backward compatibility. This includes internal fixes for correctness, security, or performance that do not change the public interface.
+The `PATCH` version is increased for releases that contain only backward-compatible bug fixes. A `PATCH` release MUST preserve both API and ABI backward compatibility. This includes internal fixes for correctness, security, or performance that do not change the public interface.
 
 ***
 
@@ -55,23 +55,22 @@ Under SemVer 2.0.0, we may use pre-release tags and build metadata.
 
 ## Branches
 
-Going forward, we will try to come as close as possible to trunk-based development. This means that, whenever possible, we will create our release branches off of `develop`. We will only create a maintenance branch (e.g., `v3.x`) when breaking changes are made to `develop`. Unlike our current branch/tag scheme, these maintenance branches should have a limited lifespan (1-2 releases, rather than multiple years).
+Going forward, we will try to come as close as possible to trunk-based development. This means that, whenever possible, we will create our release branches off of `develop`. We will only create a maintenance branch (e.g., `v3`) when breaking changes are made to `develop`. Unlike our current branch/tag scheme, these maintenance branches will only stick around until the next major release.
 
 Specifics:
 
 * `develop` will continue to be the main development trunk
-* `v2.x`, etc. will be the maintenance branch (like `hdf5_1_14`)
-  * Only created when breaking changes are merged to develop
+* `v2`, etc. will be the maintenance branch (like `hdf5_1_14`)
+  * Only created when a change that requires a new major version is merged to develop
   * Kept in sync with `develop` via cherry-picking
-  * Only one maintenance branch will be alive at one time
-  * No longer maintained until the next release will be a major release
-* `v2.0`, `v2.1` etc. will be release branches (like `hdf5_1_14_5`)
+  * Only one maintenance branch will be alive at one time, once the next major version is released it becomes inactive
+* `v2.0.0`, `v2.0.1`, `v2.1.0` etc. will be release branches (like `hdf5_1_14_5`)
   * The purpose is to provide stability as we prepare the release
   * Created shortly before a release
   * Not kept in sync with parent branch - just cherry picks of anything important for the release
   * Tags are created from this branch when we release
-  * Patch releases will be created by cherry picking bugfixes into this branch and creating a new release tag
-  * Can be kept around for posterity
+  * Minor and patch releases are handled the same here, if there is a change that requires a minor release, bump that number and set the patch number to 0, otherwise just bump the patch number
+  * Can be kept around for posterity, but will be inactive after the associated release
 
 ## Tags
-Tags for released versions will be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity, but will also create new tags for all released versions of HDF5 that use the `vx.y.z` scheme. This will make it easier to check out various versions of the library.
+Tags for released versions will similarly be named `v<major>.<minor>.<patch>`. We will keep old tags around for posterity, but will also create new tags for all released versions of HDF5 that use the `vx.y.z` scheme. This will make it easier to check out various versions of the library.
