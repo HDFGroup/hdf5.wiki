@@ -80,9 +80,9 @@ Tags for released versions will similarly be named `v<major>.<minor>.<patch>`. W
 * All development done only in `develop`:
 * It is time to release
   * Since there were only bugfixes it is a patch release, create `v2.0.1` branch from `develop`, run release tasks, create `v2.0.1` tag and release it
-* Continue development on `develop`
-* There is a change merged to `develop` that requires a new major version. Create `v2` branch from `develop`
-* Development continues on `develop`, but from this point, all changes that don't require a new major version or depend on code only in `develop` must be cherry picked from `develop` to `v2`
+* Continue development in `develop`
+* There is a change merged to `develop` that requires a new major version. Create `v2` branch from `develop`.
+* Development continues in `develop`, but from this point, all changes that don't require a new major version or depend on code only in `develop` must be cherry picked from `develop` to `v2`
 * It is time to release
   * Since there was an API addition in `v2` since 2.0.1 it is a minor release, create `v2.1.0` branch from `v2`, run release tasks, create `v2.1.0` tag and release it
 * It is decided that the next release will be a major release, so `v2` is made inactive
