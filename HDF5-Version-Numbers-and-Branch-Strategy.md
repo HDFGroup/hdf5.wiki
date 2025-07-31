@@ -32,8 +32,8 @@ The `MINOR` version is increased for new, backward-compatible features. A `MINOR
 
 The `MINOR` version is increased when:
 
-    1. New functions are added to the public API.
-    2. Existing features are marked as deprecated.
+1. New functions are added to the public API.
+2. Existing features are marked as deprecated.
 
 When the `MINOR` version is increased, the `PATCH` version MUST be reset to `0`.
 
