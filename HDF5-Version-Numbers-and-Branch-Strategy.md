@@ -6,6 +6,7 @@ The versioning policy follows the `MAJOR.MINOR.PATCH` Semantic Versioning Specif
 The backward compatibility is defined as follows:
 * **API Backward Compatibility** (Source Level): User source code that compiles against version X.Y.Z of the library MUST compile without modification against any later version X.A.B where A >= Y. This means no functions or public data structures are removed or renamed.
 * **ABI Backward Compatibility** (Binary Level): An application dynamically linked against version X.Y.Z of the shared library MUST run without recompilation against any later version X.A.B where A >= Y. This is a stricter requirement that prohibits changes to function signatures or the memory layout of public data structures.
+* **File Format Backward Compatibility**: Files created by version X.Y.Z of the library MUST be readable in their entirety by any version X.A.B, with no restrictions on A and B.
 
 ## Versioning Policy Definition 📝
 
