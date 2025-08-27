@@ -1,17 +1,17 @@
 # Proposed Linux distributions to test with reasons for choice  
 These 3 or 4 should be sufficient to cover changes to the top 10 Linux distributions.
-## Github Ubuntu-latest (24.04)
+## Ubuntu 
 * Ubuntu is the available Linux for github runners
 * Ubuntu is based on Debian, and is also the basis for Linux Mint, Pop!_OS, Zorin OS and elementary OS.
-## Fedora 42
+## Fedora 
 * Cutting edge open-source technology 
 * Sponsored by Red Hat
 * CentOS Stream / Rocky Linux / AlmaLinux are Red Hat compatible.
 * LLNL, NCSA and Sandia machines are running Red Hat Enterprise Linux, but Fedora has the latest changes. 
-## OpenSUSE (15.6) Tumbleweed
+## Suse
 * Running SLES 1on Perlmutter at NERSC and Frontier at ORNL
 * Like Fedora, OpenSUSE should have latest changes
-## Arch Linux 2025.08.01
+## Arch
 * Linux kernel 6.15.8;  Docker image available
 * Basis for Manjaro and EndeavourOS
 * Do we need this?
