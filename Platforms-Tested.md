@@ -11,10 +11,7 @@ These 3 or 4 should be sufficient to cover changes to the top 10 Linux distribut
 ## Suse
 * Running SLES 1on Perlmutter at NERSC and Frontier at ORNL
 * Like Fedora, OpenSUSE should have latest changes
-## Arch
-* Linux kernel 6.15.8;  Docker image available
-* Basis for Manjaro and EndeavourOS
-* Do we need this?
+
 
 # HPC machines tested
 * LLNL:  Red Hat Enterprise Linux release 8.10 (Ootpa) for all but Lassen
