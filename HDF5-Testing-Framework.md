@@ -55,12 +55,12 @@ Set up a controlled testing environment that reflects the target deployment scen
 ### Regression Testing (Lead: Larry Knox)
 | Metric | Description |
 |--------|-------------|
-|Backward Compatibility | ------------- |
-|API Stability | ------------- |
-|Data Integrity | ------------- |
-|Performance Consistency | ------------- |
-|Cross-Platform Consistency | ------------- |
-|Error Handling | ------------- |
+|Backward Compatibility | Ensure older HDF5 files can still be read and written correctly |
+|API Stability | Confirm that public APIs behave consistently across versions |
+|Data Integrity | Validate that data stored and retrieved remains unchanged |
+|Performance Consistency | Detect any regressions in read/write performance |
+|Cross-Platform Consistency | Ensure consistent behavior across supported platforms and compilers |
+|Error Handling | Confirm that known error conditions are still handled correctly |
 
 ### Performance Testing (Lead: Joe Lee)
 | Metric | Description |
