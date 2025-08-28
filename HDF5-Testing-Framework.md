@@ -19,7 +19,7 @@ Evaluate the efficiency, scalability, and reliability of HDF5 operations under v
 ### Performance Evaluation:
 - Read/write throughput
 - Latency
-- Memory usage
+- Memory usage (Currently not monitored)
 - I/O patterns across different configurations and environments
 
 
@@ -38,6 +38,7 @@ Set up a controlled testing environment that reflects the target deployment scen
 ## Recommended Tools and Utilities
 - HDF5 command-line utilities: `h5perf`, `h5dump`, `h5stat`
 - Custom benchmarking scripts using `h5py` or C APIs
+  - Other benchmarks to be determined later
 - H5Bench suite:
   - Simulates common HDF5 usage patterns
   - Supports parallel I/O
@@ -53,6 +54,7 @@ Set up a controlled testing environment that reflects the target deployment scen
 
 ## Testing Metrics
 ### Regression Testing (Lead: Larry Knox)
+ - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
 | Metric | Description |
 |--------|-------------|
 |Backward Compatibility | Ensure older HDF5 files can still be read and written correctly |
@@ -63,6 +65,7 @@ Set up a controlled testing environment that reflects the target deployment scen
 |Error Handling | Confirm that known error conditions are still handled correctly |
 
 ### Performance Testing (Lead: Joe Lee)
+ - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
 | Metric | Description |
 |--------|-------------|
 | Throughput Measurement | Assess read/write speeds for different dataset sizes and access patterns |
@@ -86,7 +89,7 @@ Set up a controlled testing environment that reflects the target deployment scen
 
 ## Reporting and Analysis
 Document test results with:
-- Summary of test configurations
+- Summary of test configurations (Larry, Pull from CDash)
 - Tabulated performance metrics
 - Observations and anomalies
 - Recommendations for optimization
