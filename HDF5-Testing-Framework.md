@@ -1,4 +1,4 @@
-# HDF5 Testing Framework? Guidelines?
+# HDF5 Testing Framework
 
 ## Objectives
 - Regression Testing:
