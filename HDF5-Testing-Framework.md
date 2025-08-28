@@ -1,6 +1,6 @@
 # HDF5 Testing Framework? Guidelines?
 
-## Testing Objectives
+## Objectives
 - Regression Testing:
 Verify that updates, bug fixes, or enhancements to the HDF5 library maintain compatibility with previous versions and do not alter the expected behavior of existing features, APIs, or data formats.
 - Performance Evaluation:
