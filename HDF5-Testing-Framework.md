@@ -4,7 +4,7 @@
 - Regression Testing:
 Verify that updates, bug fixes, or enhancements to the HDF5 library maintain compatibility with previous versions and do not alter the expected behavior of existing features, APIs, or data formats.
 - Performance Evaluation:
-Evaluate the efficiency, scalability, and reliability of HDF5 operations under various workloads:
+Evaluate the efficiency, scalability, and reliability of HDF5 operations under various workloads.
 
 ## Key Areas
 
@@ -28,7 +28,6 @@ Evaluate the efficiency, scalability, and reliability of HDF5 operations under v
 
 ## Environment Setup
 Set up a controlled testing environment that reflects the target deployment scenario:
-
 
 - Hardware specifications (CPU, RAM, storage type)
 - Operating system and file system details
@@ -55,6 +54,7 @@ Set up a controlled testing environment that reflects the target deployment scen
 ## Testing Metrics
 ### Regression Testing (Lead: Larry Knox)
  - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
+
 | Metric | Description |
 |--------|-------------|
 |Backward Compatibility | Ensure older HDF5 files can still be read and written correctly |
@@ -66,6 +66,7 @@ Set up a controlled testing environment that reflects the target deployment scen
 
 ### Performance Testing (Lead: Joe Lee)
  - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
+
 | Metric | Description |
 |--------|-------------|
 | Throughput Measurement | Assess read/write speeds for different dataset sizes and access patterns |
