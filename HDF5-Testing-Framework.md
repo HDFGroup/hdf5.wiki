@@ -96,4 +96,8 @@ Document test results with:
 - Recommendations for optimization
 - Comparison with baseline or previous versions
 
+## Reference
 
+* https://github.com/h5py/h5py/tree/master/benchmarks
+* https://hpf.hdfgroup.org/
+* https://grafana.hdfgroup.org/
