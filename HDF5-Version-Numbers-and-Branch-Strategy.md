@@ -48,9 +48,7 @@ The `PATCH` version is increased for releases that contain only backward-compati
 
 Under [SemVer 2.0.0](https://semver.org/spec/v2.0.0.html), we may use pre-release tags and build metadata.
 
-* Pre-release versions (e.g., 2.0.0-alpha.1, 2.0.0-beta) indicate that a version is unstable and may not satisfy the intended compatibility requirements of its associated regular version.
-
-* Build metadata (e.g., 2.0.0+20240717) may be appended with a plus sign. This metadata is ignored when determining version precedence.
+* Pre-release versions should be formatted by appending a `-` followed by a number 'X', resulting in 'MAJOR.MINOR.PATCH-X' (e.g., 2.0.0-1, 2.0.0-2).
 
 # Branch/Tag Strategy
 
