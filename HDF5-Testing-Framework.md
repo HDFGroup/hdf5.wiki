@@ -53,6 +53,11 @@ Set up a controlled testing environment that reflects the target deployment scen
 
 ## Testing Metrics
 ### Regression Testing (Lead: Larry Knox)
+
+- [ ] h5bench on HPC
+- [ ] standardize build name
+
+
  - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
 
 | Metric | Description |
@@ -66,6 +71,9 @@ Set up a controlled testing environment that reflects the target deployment scen
 
 ### Performance Testing (Lead: Joe Lee)
  - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
+
+
+- [ ] 1.14.6 graph for VDS & netCDF
 
 | Metric | Description |
 |--------|-------------|
