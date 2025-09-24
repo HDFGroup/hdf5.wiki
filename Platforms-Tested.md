@@ -14,6 +14,9 @@ These 3 or 4 should be sufficient to cover changes to the top 10 Linux distribut
 
 
 # HPC machines tested
+
+This should be auto-populated from CDash using Python script.
+
 * LLNL:  Red Hat Enterprise Linux release 8.10 (Ootpa) for all but Lassen
 * * Corona:  Linux 4.18.0-553.63.1.1toss.t4.x86_64``
 * * Dane: * *  Linux 4.18.0-553.63.1.1toss.t4.x86_64``
