@@ -1,6 +1,5 @@
 - [[Home]]
     - [[Change Policy]]
-    - [[Getting Started with HDF5 Development]]
     - [[HDF5 2.0 Release Planning]]
     - [[HDF5 Version Numbers and Branch Strategy]]
     - [[HDF5 Working Group]]
