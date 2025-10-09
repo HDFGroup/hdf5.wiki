@@ -68,8 +68,6 @@ HDF5 is tested across 7 major CPU architectures to ensure portability:
 #### macOS (Darwin)
 | Version | Codename | Workflow | Key Features |
 |---------|----------|----------|--------------|
-| **macOS 12** | Monterey | `mac-xcode.yml` | Xcode baseline |
-| **macOS 13** | Ventura | `mac13-off.yml`, `mac13-*.yml` | Clang 15/17, MPICH, S3 VFD |
 | **macOS 14** | Sonoma | `mac14-*.yml` | Xcode 16, Clang 19, Flang |
 | **macOS 15** | Sequoia | `mac15.yml`, `mac15-xcode.yml` | Latest OS testing |
 | **iOS** | - | `ios.yml` | Mobile platform |
