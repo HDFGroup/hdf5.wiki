@@ -122,7 +122,7 @@ HDF5 is tested across 7 major CPU architectures to ensure portability:
 |----------|-----------|-----------|-------|
 | **GCC** | Default on Linux/BSD | All Linux, BSD | Minimum version tested via `lin-gcc_min.yml` |
 | **GCC ARM** | `lin-gcc_arm64.yml`, `lin-gcc_arm64-cpp.yml` | ARM64 | Cross-compilation |
-| **Clang/LLVM** | `mac13-ninja-clang*.yml`, `lin-clang-s_l.yml` | macOS, Linux | Versions 15, 17, 19 |
+| **Clang/LLVM** | `mac15-ninja-clang*.yml`, `lin-clang-s_l.yml` | macOS, Linux | Versions 15, 17, 19 |
 | **Intel ICX** | `lin-icx*.yml`, `win-ninja-icx*.yml` | Linux, Windows | oneAPI compiler |
 | **NVIDIA NVHPC** | `lin-nvhpc*.yml`, `lin-ninja-nvhpc*.yml` | Linux | HPC optimizations |
 | **AOCC** | `aocc.yml`, `lin-aocc-ompi*.yml` | Linux | AMD optimizing compiler |
@@ -186,7 +186,7 @@ HDF5 is tested across 7 major CPU architectures to ensure portability:
 | VFD | Workflows | Description |
 |-----|-----------|-------------|
 | **Subfiling** | `*-sf.yml`, `vfd-subfiling.yml` | Distributed file I/O for HPC |
-| **ROS3** | `mac13-sh-s3.yml`, `vfd-ros3.yml` | Read-only S3 access |
+| **ROS3** | `mac15-sh-s3.yml`, `vfd-ros3.yml` | Read-only S3 access |
 | **General VFD** | `vfd.yml`, `vfd-main.yml` | All VFD tests |
 
 #### Virtual Object Layer (VOL)
@@ -208,7 +208,7 @@ HDF5 is tested across 7 major CPU architectures to ensure portability:
 | **Release** | Default in most workflows | Production builds |
 | **RelWithDebInfo** | `lin-icx-f-p-sf.yml` | Optimized with debug symbols |
 | **Debug** | `d.yml`, `*-d-*.yml` | Full debugging |
-| **All Features OFF** | `mac13-off.yml` | Minimal build validation |
+| **All Features OFF** | `mac15-off.yml` | Minimal build validation |
 | **Warnings as Errors** | Most workflows with `HDF5_ENABLE_ALL_WARNINGS` | Code quality enforcement |
 
 ### 8. Compression & I/O Libraries
