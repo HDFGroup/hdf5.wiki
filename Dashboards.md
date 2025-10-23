@@ -3,6 +3,6 @@
 * [grafana](https://grafana.hdfgroup.org/?orgId=1)
 * [h5bench](https://hyoklee.github.io/h5bench/)
 * h5py [time](https://hyoklee.github.io/h5py/benchmarks/time/) [speed](https://hyoklee.github.io/h5py/benchmarks/speed/)
-* hpf [2.0.0/lin](https://hyoklee.github.io/hpf/benchmarks/) [2.0.0/win](https://hyoklee.github.io/hpf/benchmarks/)  [1.0.0](https://hpf.hdfgroup.org/)
+* hpf [2.0.0/lin](https://hyoklee.github.io/hpf/benchmarks/) [2.0.0/win](https://hyoklee.github.io/hpf/benchmarks_win/)  [1.0.0](https://hpf.hdfgroup.org/)
 * [ior](https://hyoklee.github.io/ior/dev/bench-serial/)
 * [netcdf-c](https://hyoklee.github.io/netcdf-c/benchmarks/)
