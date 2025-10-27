@@ -30,6 +30,7 @@
 ## HPF-2.0 
 
 * [Linux](https://hyoklee.github.io/hpf/benchmarks/)
+* [Mac](https://hyoklee.github.io/hpf/benchmarks_mac/)
 * [Windows](https://hyoklee.github.io/hpf/benchmarks_win/)
 
 ## HPF-1.0
