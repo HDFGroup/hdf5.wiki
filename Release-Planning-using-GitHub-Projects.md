@@ -1,4 +1,4 @@
-## Release Planning Framework
+## Release Milestone Framework
 
 | **Element**        | **Description**                                                                 |
 |---------------------|-------------------------------------------------------------------------------|
@@ -16,13 +16,13 @@
 | **P1 – High**      | High impact; should be resolved soon but doesn’t block the entire system. May affect key features or cause major inconvenience. | 50% |
 | **P2 – Medium**    | Important but not urgent. Improves user experience, stability, or maintainability. Can be postponed or scheduled when resources are available. | N/A |
 | **P3 – Low**       | Nice to have; unlikely to cause real problems. Can be postponed or scheduled when resources are available. | N/A |
-| **HDFG_Internal**  | Internally coded for HDFG use; customer-paid or requested feature. | 100% |
+| **HDFG_Internal**  | Internally coded for HDFG use. | 100% |
 
 ---
 
 ## Release Gating
 
-| **Type**           | **Description**                                                                 | **Target** |
+| **Type**           | **Description**                                                                 | **Release Target** |
 |---------------------|-------------------------------------------------------------------------------|------------|
 | **Blocker**        | Hard requirement for the release. Cannot proceed until resolved, regardless of priority. | 100% |
 | **Nice to Have**   | Not required; can be deferred if needed. Critical issues cannot be marked as Nice to Have. | 70% |
