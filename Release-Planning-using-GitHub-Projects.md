@@ -1,3 +1,9 @@
+# Release Planning using GitHub Projects
+
+The HDF Group tracks all publicly visible features (excluding internal refactoring) and issues on GitHub, ensuring transparency and allowing the community to follow release progress. This is done through the use of [HDF5 Triage & Track ](https://github.com/orgs/HDFGroup/projects/39)GitHub Project.
+
+See below for additional details.
+
 ## Release Milestone Framework
 - **Release Milestone:** Captures the scope and timeline of a release.
 - **Scope:** Defined by GitHub issues tagged with the milestone label.
