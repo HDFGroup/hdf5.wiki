@@ -19,41 +19,43 @@
 ## Release Gating
 | Type | Description | Release Target |
 |------|-------------|----------------|
-| **Blocker** | Hard requirement for the release. Cannot proceed until resolved, regardless of priority. | 100% |
-| **Nice to Have** | Not required; can be deferred if needed. Critical issues cannot be marked as Nice to Have. | 70% |
+| **Release_Blocker** | Hard requirement for the release. Cannot proceed until resolved, regardless of priority. | 100% |
+| **Release_Nice to Have** | Not required; can be deferred if needed. Critical issues cannot be marked as Nice to Have. | 70% |
+| **Release_Deferred** | Deferred issues for future consideration. | N/A |
+| **Release_Missed** | Issues missed in the current release cycle. | N/A |
 
 ---
 
 ## Priority and Release Blocker Status
 - **Priority (P0, P1, P2, etc.):** Reflects urgency and importance relative to other work. Guides sequencing and resource allocation.
-- **Blocker (e.g., `release-blocker`):** Indicates a hard requirement for the release. The release cannot proceed until resolved, regardless of priority.
+- **Blocker (e.g., `Release Blocker`):** Indicates a hard requirement for the release. The release cannot proceed until resolved, regardless of priority. It’s a dependency, not a rank of urgency.
 
 ### Examples:
-- High-priority issue that isn’t a blocker (e.g., bug in a non-critical feature).
-- Medium-priority issue that is a blocker because it affects release scope (e.g., new API required before tagging).
+- A high-priority issue that isn’t a blocker (e.g., a bug in a non-critical feature).
+- A medium-priority issue that is a blocker because it affects something in the release scope (e.g., a new API that must land before tagging).
 
 **Separate Labels:**
-- One set of labels for priority (P0, P1, P2, etc.).
+- One set of labels or tags for priority (P0, P1, P2, etc.).
 - A separate tag for release blockers (e.g., `release-blocker`, `must-merge`).
 
 ---
 
 ## Release Closure and Future Planning
 - At the time of release:
-  - Close the milestone.
-  - Move any `release_nice_to_have` issues to the next milestone for future planning.
+  - Open issues under the release milestone are moved to the next milestone for planning into a future release.
+  - The current release milestone is closed.
 - During a new release planning cycle:
-  - Technical Leads and Product Owner re-evaluate:
-    - Backlog of issues.
-    - Product roadmap.
+  - Technical Leads, together with the Product Owner, re-evaluate the size and priority of:
+    - Issues tagged with backlog status.
     - Issues tagged as `release_missed`, `release_deferred`, and `release_nice_to_have`.
-  - Groom and tag issues for the next release.
+  - This grooming process identifies issues for the next release.
+  -  The planning lead collaborates with the product and technical leads to allocate resources and schedule the next release's timeline and scope
 
 ---
 
-### Policy Summary
+## Policy Summary
 - All releases must have a defined milestone, scope, and timeline.
-- Issues prioritized using P0–P3 scale and tagged accordingly.
-- Blocker issues resolved before release; Nice to Have items may be deferred.
-- Priority and blocker status tracked separately.
-- Post-release, milestones closed and deferred issues re-evaluated during next planning cycle.
+- Issues must be prioritized using the P0–P3 scale and tagged accordingly.
+- Blocker issues must be resolved before release; Nice to Have items may be deferred.
+- Internal HDFG issues are mandatory for inclusion in the release.
+- Priority and blocker status are tracked separately to clarify urgency vs. dependency.
