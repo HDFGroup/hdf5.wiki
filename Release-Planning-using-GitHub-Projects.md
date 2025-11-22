@@ -8,8 +8,8 @@ See details below.
 
 ## Release Milestone Framework
 - **Release Milestone:** Captures the scope and timeline of a release.
-- **Scope:** Defined by GitHub issues tagged with the milestone label.
-- **Timeline:** Defined by the milestone date.
+- **Release Scope:** Defined by GitHub issues tagged with the milestone label.
+- **Release Timeline:** Defined by the milestone date.
 
 ---
 
