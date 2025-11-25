@@ -1,6 +1,5 @@
 - [[Home]]
     - [[Change Policy]]
-    - [[HDF5 2.0 Release Planning]]
     - [[HDF5 Version Numbers and Branch Strategy]]
     - [[HDF5 Working Group]]
         - [[2025]]
