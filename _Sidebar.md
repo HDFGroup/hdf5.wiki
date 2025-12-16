@@ -2,6 +2,7 @@
     - [[Change Policy]]
     - [[HDF5 Version Numbers and Branch Strategy]]
     - [[HDF5 Working Group]]
+        - [[2026]]
         - [[2025]]
         - [[2024]]
     - [[HDF5 Testing Framework]]
