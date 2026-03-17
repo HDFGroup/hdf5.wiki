@@ -1,5 +1,5 @@
 💻 Zoom link: https://us06web.zoom.us/j/89601195963 <br>
-🗒️ 2025 Agenda/Notes: https://github.com/HDFGroup/hdf5/wiki/2025
+🗒️ 2026 Agenda/Notes: https://github.com/HDFGroup/hdf5/wiki/2026
 
 > [!NOTE]
 > Please note that by joining and participating in these Working Group meetings, you acknowledge that your name will be visible to other attendees in the Zoom session, and this participation will be considered a public record. Furthermore, your verbal or written contributions may be included in the publicly accessible meeting notes and summary.
@@ -62,6 +62,7 @@ To support effective collaboration, inclusive participation, and progress toward
 
 ## Meetings
 
+*  [[2026]]
 *  [[2025]]
 *  [[2024]]
 
