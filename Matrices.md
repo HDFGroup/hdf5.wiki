@@ -26,3 +26,17 @@ Shared file, different datasets, write/write | Disjointness not assumed by defau
 Same dataset, disjoint chunk write/write | Only when explicitly supported | S | CF late
 Same dataset, overlapping write/write | Same chunk or overlapping logical region | S | stay S
 Same object lifetime race | One thread may close while another uses same ID | U | stay U
+
+## Maintainer-facing companion matrix
+
+Component class | Phase 0 default | First promotion gate | Hard rule
+-- | -- | -- | --
+H5/H5TS global lifecycle | S | none in Phase 0 | shutdown races stay U
+H5E / H5CX | S | thread-local correctness + callback re-entry tests | no shared mutable context
+H5I / H5P | S | read-only sharing and refcount/lifetime tests | mutation of same object not concurrent
+H5VL dispatch | S | connector stack classified safe | unknown stacks fall back to S or reject
+VFD layer | S | small built-in whitelist only | unknown VFDs/plugins default S/U
+H5S / H5T | S | per-op state, no shared mutable objects | shared mutable objects not concurrent
+Native VOL read kernels | S | pre-materialized work units; no core locks across filters/callbacks | unsupported stacks fall back
+Metadata cache / page buffer / chunk cache | S | explicit rearchitecture + deadlock tests | no accidental promotion
+Writes / flush / file registry | S | selected disjoint cases only, late | overlapping mutation may remain S
