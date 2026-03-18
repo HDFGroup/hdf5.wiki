@@ -14,7 +14,7 @@ Scope | Preconditions | Phase 0 contract | Promotion target
 -- | -- | -- | --
 Any API on a non-threadsafe build | More than one app thread may enter HDF5 | U | none
 Any sequentially valid API on a threadsafe build | HDF5_ENABLE_THREADSAFE build | S | per-row below
-H5close() / library shutdown | Any HDF5-using thread may still run | U | stay U
+`H5close` / library shutdown | Any HDF5-using thread may still run | U | stay U
 Same physical file reopened independently | Separate opens of same physical file/path | U | stay U by default
 Distinct physical files, read/read | Independent file IDs; no shared mutable helper objects | S | C early
 Shared file ID, distinct objects, read/read | Same open handle graph; safe stack | S | CF early
@@ -27,18 +27,20 @@ Same dataset, disjoint chunk write/write | Only when explicitly supported | S | 
 Same dataset, overlapping write/write | Same chunk or overlapping logical region | S | stay S
 Same object lifetime race | One thread may close while another uses same ID | U | stay U
 
+S means “the library supports the pattern only to the extent that the same sequence would be valid sequentially.” That is why overlapping writes can stay S forever without becoming C.
+
 ## Maintainer-facing companion matrix
 
 Which package can be promoted from S to CF/C?
 
 Component class | Phase 0 default | First promotion gate | Hard rule
 -- | -- | -- | --
-H5/H5TS global lifecycle | S | none in Phase 0 | shutdown races stay U
-H5E / H5CX | S | thread-local correctness + callback re-entry tests | no shared mutable context
-H5I / H5P | S | read-only sharing and refcount/lifetime tests | mutation of same object not concurrent
-H5VL dispatch | S | connector stack classified safe | unknown stacks fall back to S or reject
+`H5`/`H5TS` global lifecycle | S | none in Phase 0 | shutdown races stay U
+`H5E` / `H5CX` | S | thread-local correctness + callback re-entry tests | no shared mutable context
+`H5I` / `H5P` | S | read-only sharing and refcount/lifetime tests | mutation of same object not concurrent
+`H5VL` dispatch | S | connector stack classified safe | unknown stacks fall back to S or reject
 VFD layer | S | small built-in whitelist only | unknown VFDs/plugins default S/U
-H5S / H5T | S | per-op state, no shared mutable objects | shared mutable objects not concurrent
+`H5S` / `H5T` | S | per-op state, no shared mutable objects | shared mutable objects not concurrent
 Native VOL read kernels | S | pre-materialized work units; no core locks across filters/callbacks | unsupported stacks fall back
 Metadata cache / page buffer / chunk cache | S | explicit rearchitecture + deadlock tests | no accidental promotion
 Writes / flush / file registry | S | selected disjoint cases only, late | overlapping mutation may remain S
