@@ -19,8 +19,8 @@ Same physical file reopened independently | Separate opens of same physical file
 Distinct physical files, read/read | Independent file IDs; no shared mutable helper objects | S | C early
 Shared file ID, distinct objects, read/read | Same open handle graph; safe stack | S | CF early
 Same dataset, disjoint simple hyperslabs, read/read | Native VOL, safe VFD/filters, no type conversion, no vlen, no app callbacks | S | CF early
-Shared H5P/H5S/H5T objects, read-only | No concurrent mutation | S | C later
-Same H5P/H5S/H5T object mutated while another op may use it | Any concurrent mutation | U | stay U unless redesign
+Shared `H5P`/`H5S`/`H5T` objects, read-only | No concurrent mutation | S | C later
+Same `H5P`/`H5S`/`H5T` object mutated while another op may use it | Any concurrent mutation | U | stay U unless redesign
 Distinct physical files, write/write | Independent file IDs | S | C late
 Shared file, different datasets, write/write | Disjointness not assumed by default | S | CF late
 Same dataset, disjoint chunk write/write | Only when explicitly supported | S | CF late
