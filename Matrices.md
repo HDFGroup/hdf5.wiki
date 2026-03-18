@@ -1,6 +1,6 @@
 Purpose: distinguishing between **safe because serialized** and **safe because truly concurrent**
 
-** Legend**
+**Legend**
 
 - **U** = unsupported / not a contract
 - **S** = supported, but serialized by the library
