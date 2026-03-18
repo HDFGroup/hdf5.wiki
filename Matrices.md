@@ -13,7 +13,7 @@ Purpose: distinguishing between **safe because serialized** and **safe because t
 Scope | Preconditions | Phase 0 contract | Promotion target
 -- | -- | -- | --
 Any API on a non-threadsafe build | More than one app thread may enter HDF5 | U | none
-Any sequentially valid API on a threadsafe build | HDF5_ENABLE_THREADSAFE build | S | per-row below
+Any sequentially valid API on a threadsafe build | `HDF5_ENABLE_THREADSAFE` build | S | per-row below
 `H5close` / library shutdown | Any HDF5-using thread may still run | U | stay U
 Same physical file reopened independently | Separate opens of same physical file/path | U | stay U by default
 Distinct physical files, read/read | Independent file IDs; no shared mutable helper objects | S | C early
