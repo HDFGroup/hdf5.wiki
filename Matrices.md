@@ -29,6 +29,8 @@ Same object lifetime race | One thread may close while another uses same ID | U 
 
 ## Maintainer-facing companion matrix
 
+Which package can be promoted from S to CF/C?
+
 Component class | Phase 0 default | First promotion gate | Hard rule
 -- | -- | -- | --
 H5/H5TS global lifecycle | S | none in Phase 0 | shutdown races stay U
