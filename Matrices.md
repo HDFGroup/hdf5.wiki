@@ -58,6 +58,8 @@ If any prerequisite fails, the library must do one of two things only: fall back
 
 ## Principles
 
+(Keep the matrix maintainable...)
+
 Separate physical-file identity from ID/handle identity.
 
 Separate process features from thread features.
@@ -66,4 +68,6 @@ Separate read-only sharing from mutation.
 
 Keep some rows intentionally non-promotable. (Example: `H5close` with live HDF5 threads, close/use races on the same ID, and blind multiple opens of the same physical file are good candidates to remain U for a long time, maybe permanently.)
 
+## Guidance
 
+Every future concurrency PR has to answer one hard question: **which matrix row is being promoted, under what exact prerequisites, and what is the fallback?**
