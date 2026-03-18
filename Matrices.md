@@ -1,3 +1,10 @@
+## Bottom line up front (BLUF)
+
+Every future concurrency PR has to answer one hard question: **which matrix row is being promoted, under what exact prerequisites, and what is the fallback?**
+
+-----
+
+
 Distinguish between **safe because serialized** (`HDF5_ENABLE_THREADSAFE`) and **safe because truly concurrent** (`HDF5_ENABLE_CONCURRENCY`)
 
 **Legend**
@@ -70,6 +77,3 @@ Separate read-only sharing from mutation.
 
 Keep some rows intentionally non-promotable. (Example: `H5close` with live HDF5 threads, close/use races on the same ID, and blind multiple opens of the same physical file are good candidates to remain U for a long time, maybe permanently.)
 
-## Guidance
-
-Every future concurrency PR has to answer one hard question: **which matrix row is being promoted, under what exact prerequisites, and what is the fallback?**
