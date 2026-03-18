@@ -42,3 +42,28 @@ H5S / H5T | S | per-op state, no shared mutable objects | shared mutable objects
 Native VOL read kernels | S | pre-materialized work units; no core locks across filters/callbacks | unsupported stacks fall back
 Metadata cache / page buffer / chunk cache | S | explicit rearchitecture + deadlock tests | no accidental promotion
 Writes / flush / file registry | S | selected disjoint cases only, late | overlapping mutation may remain S
+
+## CI/CD implications
+
+Construct a machine-readable version of this for CI consumption. A row marked CF must say exactly what is checked at runtime:
+
+- connector stack classified safe?
+- VFD in whitelist?
+- filters re-entrant?
+- no app callback on path?
+- shared objects read-only?
+- same file via shared handle, not separate reopen?
+
+If any prerequisite fails, the library must do one of two things only: fall back to S or reject cleanly. Never silently slide into undefined behavior.
+
+## Principles
+
+Separate physical-file identity from ID/handle identity.
+
+Separate process features from thread features.
+
+Separate read-only sharing from mutation.
+
+Keep some rows intentionally non-promotable. (Example: `H5close` with live HDF5 threads, close/use races on the same ID, and blind multiple opens of the same physical file are good candidates to remain U for a long time, maybe permanently.)
+
+
