@@ -1,4 +1,4 @@
-Purpose: distinguishing between **safe because serialized** and **safe because truly concurrent**
+Distinguish between **safe because serialized** (`HDF5_ENABLE_THREADSAFE`) and **safe because truly concurrent** (`HDF5_ENABLE_CONCURRENCY`)
 
 **Legend**
 
