@@ -72,9 +72,6 @@ Set up a controlled testing environment that reflects the target deployment scen
 ### Performance Testing (Lead: Joe Lee)
  - NOTE: It is the responsibility of the test authors to address these metrics, testing only verifies pass or fail on various configurations.
 
-
-- [ ] 1.14.6 graph for VDS & netCDF
-
 | Metric | Description |
 |--------|-------------|
 | Throughput Measurement | Assess read/write speeds for different dataset sizes and access patterns |
