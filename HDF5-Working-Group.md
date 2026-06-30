@@ -7,7 +7,7 @@
 
 # Meeting Etiquette
 
-To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 Working Group meetings. These bi-weekly online sessions facilitate discussion, decision-making, and relationship-building. Let's ensure our meetings are productive and valuable!
+To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 Working Group meetings. These monthly online sessions facilitate discussion, decision-making, and relationship-building. Let's ensure our meetings are productive and valuable!
 
 > [!IMPORTANT]  
 > This meeting **does NOT** provide technical support, in-person PR reviews or granular reviews of PR details.
@@ -18,7 +18,8 @@ To support effective collaboration, inclusive participation, and progress toward
 
     The meeting agenda and any materials (slides, documents, draft proposals, etc.) **must be shared at least 48 hours in advance.** The agenda topics should include links to all relevant items.
 
-    **The meeting may be canceled if there are no pressing issues 48 hours before the meeting**. We will use a mailing list to advise of cancellations, which we will try to do as soon as possible. You can join the mailing list by sending an email to [hdf-request@freelists.org](mailto:hdf-request@freelists.org) with ‘subscribe’ in the Subject field OR by visiting https://www.freelists.org/list/hdf. You can also download the calendar invite [here](https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics).
+    **The meeting may be canceled if there are no pressing issues 48 hours prior to the scheduled time. Cancellations will be posted on the HDF Group Forum as soon as as possible. You can stay informed and engage with updates on the forum here: https://forum.hdfgroup.org.
+You can also download the calendar invite https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics.
 
 2. Preparation
 
