@@ -1,5 +1,6 @@
-💻 Zoom link: https://us06web.zoom.us/j/89601195963 <br>
-🗒️ 2026 Agenda/Notes: https://github.com/HDFGroup/hdf5/wiki/2026
+* 💻 Zoom link: https://us06web.zoom.us/j/89601195963 <br>
+* 🗒️ 2026 Agenda/Notes: https://github.com/HDFGroup/hdf5/wiki/2026
+* 📅 Calendar Invite: You can also download the calendar invite https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics.
 
 > [!NOTE]
 > Please note that by joining and participating in these Working Group meetings, you acknowledge that your name will be visible to other attendees in the Zoom session, and this participation will be considered a public record. Furthermore, your verbal or written contributions may be included in the publicly accessible meeting notes and summary.
@@ -19,7 +20,6 @@ To support effective collaboration, inclusive participation, and progress toward
     The meeting agenda and any materials (slides, documents, draft proposals, etc.) **must be shared at least 48 hours in advance.** The agenda topics should include links to all relevant items.
 
     **The meeting may be canceled if there are no pressing issues 48 hours prior to the scheduled time. Cancellations will be posted on the HDF Group Forum as soon as as possible. You can stay informed and engage with updates on the forum here: https://forum.hdfgroup.org.
-You can also download the calendar invite https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics.
 
 2. Preparation
 
