@@ -1,6 +1,6 @@
 * 💻 Zoom link: https://us06web.zoom.us/j/89601195963 <br>
 * 🗒️ 2026 Agenda/Notes: https://github.com/HDFGroup/hdf5/wiki/2026
-* 📅 Calendar Invite: You can also download the calendar invite https://forum.hdfgroup.org/uploads/short-url/3K54TAXs3ALrUHW64yrkg8o1xm3.ics.
+* 📅 Calendar Invite: You can also download the calendar invite https://forum.hdfgroup.org/uploads/short-url/bWFUnyMzy7cnIxf4YzH2cJrzVfR.ics
 
 > [!NOTE]
 > Please note that by joining and participating in these Working Group meetings, you acknowledge that your name will be visible to other attendees in the Zoom session, and this participation will be considered a public record. Furthermore, your verbal or written contributions may be included in the publicly accessible meeting notes and summary.
