@@ -1,6 +1,13 @@
-* 💻 Zoom link: https://us06web.zoom.us/j/89601195963 <br>
-* 🗒️ 2026 Agenda/Notes: https://github.com/HDFGroup/hdf5/wiki/2026
-* 📅 Calendar Invite: You can also download the calendar invite https://forum.hdfgroup.org/uploads/short-url/bWFUnyMzy7cnIxf4YzH2cJrzVfR.ics
+## 📌 Meeting Resources
+
+- 💻 **Join the Meeting:**  
+  [Zoom Meeting Link](https://us06web.zoom.us/j/89601195963)
+
+- 🗒️ **Agenda & Notes (2026):**  
+  [2026 Working Group Notes](https://github.com/HDFGroup/hdf5/wiki/2026)
+
+- 📅 **Calendar Invitation:**  
+  You can download the [Calendar Invite](https://forum.hdfgroup.org/uploads/short-url/bWFUnyMzy7cnIxf4YzH2cJrzVfR.ics) The downloadable calendar invite (.ics) provides the recurring meeting series schedule; however, meeting cancellations or schedule changes made after the file is published may not be reflected in calendars that have imported the file. For the most current meeting status, including cancellations and schedule updates, please refer to the [2026 Agenda & Notes](https://github.com/HDFGroup/hdf5/wiki/2026) page.
 
 > [!NOTE]
 > Please note that by joining and participating in these Working Group meetings, you acknowledge that your name will be visible to other attendees in the Zoom session, and this participation will be considered a public record. Furthermore, your verbal or written contributions may be included in the publicly accessible meeting notes and summary.
