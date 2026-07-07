@@ -5,6 +5,9 @@
 
 - 🗒️ **Agenda & Notes (2026):**  
   [2026 Working Group Notes](https://github.com/HDFGroup/hdf5/wiki/2026)
+  - Please provide time estimates for each agenda item.
+  - **Agenda items must be added at least 48 hours before the meeting, and they should be deleted or moved to the next meeting no later than 10 hours before the scheduled start time. **
+
 
 - 📅 **Calendar Invitation**
   - Download the recurring meeting series calendar: [Calendar Invite](https://forum.hdfgroup.org/uploads/short-url/bWFUnyMzy7cnIxf4YzH2cJrzVfR.ics)
