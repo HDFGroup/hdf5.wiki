@@ -10,7 +10,7 @@
 
 
 - 📅 **Calendar Invitation**
-  - Download the recurring meeting series calendar: [Calendar Invite](https://forum.hdfgroup.org/uploads/short-url/bWFUnyMzy7cnIxf4YzH2cJrzVfR.ics)
+  - Download the recurring meeting series calendar: [Calendar Invite](https://forum.hdfgroup.org/uploads/short-url/zrzJMFQUT3pePo1LY2pnRYLNCgM.ics)
 
   - The downloaded `.ics` file provides the recurring meeting schedule; however, meeting cancellations or schedule changes made after the file is published may **not** be reflected in calendars that have imported the file. 
   - For the most current meeting schedule, cancellations, agendas, and notes, please refer to the [2026 Agenda & Notes](https://github.com/HDFGroup/hdf5/wiki/2026) page.
